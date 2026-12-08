@@ -2,7 +2,7 @@ window.useGamePack = true;
 if (window.gamePreloads == undefined) window.gamePreloads = [];
 if (window.gamePreloadsBefore == undefined) window.gamePreloadsBefore = [];
 if (window.useGamePack) {
-    window.gamePreloads.push("js/jspack.js?v=depth-20261208");
+    window.gamePreloads.push("js/jspack.js?v=depth-buildings-20261208");
 } else {
     window.gamePreloads.push("js/game_js.js");
     window.gamePreloads.push("js/pixi-sound.js");
