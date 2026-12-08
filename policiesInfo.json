@@ -1,8 +1,8 @@
 [
     {
         "className": "FoodRationing",
-        "name": "Food Rationing",
-        "description": "Your citizens consume half as much food. However, their happiness is reduced by a third if it's above 10.",
+        "name": "Racionamiento de alimentos",
+        "description": "Tus habitantes consumen la mitad de comida, pero su felicidad se reduce en un tercio si supera 10.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -12,8 +12,8 @@
     },
     {
         "className": "SmallerClasses",
-        "name": "Smaller Class Sizes",
-        "description": "Schools give a 15% better eduction, but their capacity is reduced by a third.",
+        "name": "Clases más pequeñas",
+        "description": "Las escuelas ofrecen una educación un 15 % mejor, pero su capacidad se reduce en un tercio.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -23,8 +23,8 @@
     },
     {
         "className": "MandatoryOvertime",
-        "name": "Mandatory Overtime",
-        "description": "Your citizens work two hours per day longer. Their happiness goes down gradually while this policy is implemented. After you end it, happiness starts to restore again slowly after a day.",
+        "name": "Horas extra obligatorias",
+        "description": "Tus habitantes trabajan dos horas más al día. Su felicidad disminuye gradualmente mientras rige la política. Un día después de retirarla, comienza a recuperarse lentamente.",
         "food": 0,
         "wood": 0,
         "stone": 0,
