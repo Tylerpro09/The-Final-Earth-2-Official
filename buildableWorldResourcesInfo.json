@@ -1,9 +1,9 @@
 [
     {
         "textureName": "spr_forest@0,0,20,20",
-        "name": "Forest",
-        "className": "Forest",        
-        "description": "Plant young trees which will grow to a forest.",
+        "name": "Bosque",
+        "className": "Forest",
+        "description": "Planta árboles jóvenes que crecerán hasta formar un bosque.",
         "initialGrow": 10,
         "food": 0,
         "wood": 20,
@@ -14,9 +14,9 @@
     },
     {
         "textureName": "spr_pineforest@0,0,20,20",
-        "name": "Pine Forest",
+        "name": "Bosque de pinos",
         "className": "PineForest",
-        "description": "Plant young trees which will grow to a pine forest.",
+        "description": "Planta árboles jóvenes que crecerán hasta formar un bosque de pinos.",
         "initialGrow": 10,
         "food": 0,
         "wood": 20,
