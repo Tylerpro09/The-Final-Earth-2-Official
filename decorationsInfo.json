@@ -1,7 +1,7 @@
 [
     {
         "textureName": "spr_grass",
-        "name": "High Grass",
+        "name": "Pasto alto",
         "description": "",
         "food": 0,
         "wood": 1,
@@ -12,7 +12,7 @@
     },
     {
         "textureName": "spr_flowers",
-        "name": "High Grass with Flowers",
+        "name": "Pasto alto con flores",
         "description": "",
         "food": 0,
         "wood": 1,
@@ -23,7 +23,7 @@
     },
     {
         "textureName": "spr_decoration_rocks",
-        "name": "Small Rocks",
+        "name": "Rocas pequeñas",
         "description": "",
         "food": 0,
         "wood": 0,
@@ -34,8 +34,8 @@
     },
     {
         "textureName": "spr_removedecoration",
-        "name": "Remove Decoration",
-        "description": "Clear any decoration from a world surface.",
+        "name": "Quitar decoración",
+        "description": "Elimina las decoraciones de la superficie de un mundo.",
         "food": 0,
         "wood": 0,
         "stone": 0,
