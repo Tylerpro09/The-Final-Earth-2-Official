@@ -3,8 +3,8 @@
         {
             "name": "Start",
             "title": "",
-            "text": "It's 2142, and earth is a wasteland. Colonizing this tiny world is humanity's only hope.\n\nFirst, you'll need some more building materials. Let's build a woodcutting center.",
-            "quickText": "Build a woodcutting center.",
+            "text": "Estamos en el año 2142 y la Tierra es un páramo. Colonizar este pequeño mundo es la única esperanza de la humanidad.\n\nPrimero necesitas materiales de construcción. Empecemos por un centro maderero.",
+            "quickText": "Construye un centro maderero.",
             "nextGoal": "BuildStoneMine",
             "subGoals": [
                 {
@@ -27,8 +27,8 @@
         {
             "name": "BuildStoneMine",
             "title": "",
-            "text": "Good job! Now, collect some wood and build a stone mine.",
-            "quickText": "Build a stone mine.",
+            "text": "¡Bien hecho! Reúne madera y construye una mina de piedra.",
+            "quickText": "Construye una mina de piedra.",
             "nextGoal": "GatherWoodAndStone",
             "subGoals": [
                 {
@@ -45,8 +45,8 @@
         {
             "name": "GatherWoodAndStone",
             "title": "",
-            "text": "Well done! Right now, nobody is going to gather stone, as everybody already has a job at the woodcutting center. Let's reassign some of these workers.",
-            "quickText": "Gather 6 wood and 4 stone. You'll need to reassign some workers.",
+            "text": "¡Bien! Nadie extraerá piedra todavía porque todos trabajan en el centro maderero. Reasigna a algunos trabajadores.",
+            "quickText": "Reúne 6 de madera y 4 de piedra. Tendrás que reasignar trabajadores.",
             "nextGoal": "BuildIndoorFarmAndHouse",
             "subGoals": [
                 {
@@ -62,10 +62,12 @@
         {
             "name": "BuildIndoorFarmAndHouse",
             "title": "",
-            "text": "You used a space ship to get here. Some of your friends are still on it. You'll want to give them a place to live. A steady food supply would be nice, too.\n\nTo accomplish these goals, let's build a house and an indoor farm.[nonmobi] Please note that buildings can be stacked.",
-            "quickText": "Build a house and an indoor farm.",
+            "text": "Llegaste en una nave espacial y algunos amigos siguen a bordo. Necesitan un lugar donde vivir y un suministro estable de comida.\n\nConstruyamos una casa y una granja de interior.[nonmobi] Puedes apilar edificios.",
+            "quickText": "Construye una casa y una granja de interior.",
             "nextGoal": "SpawnMorePeople",
-            "flags": { "hiddenBoost": false },
+            "flags": {
+                "hiddenBoost": false
+            },
             "subGoals": [
                 {
                     "type": "BuildPermanents",
@@ -87,8 +89,8 @@
         {
             "name": "SpawnMorePeople",
             "title": "",
-            "text": "Good job! Some more people will arrive soon.\nIt could be helpful to learn some more about this world. In particular, the alien ruins look quite interesting. Let's build an exploration center to learn all about them and maybe get some useful resources too.[mobi]\nIf you ever think the game is going a bit too slowly, you can speed it up with the Game Speed button near the bottom right.",
-            "quickText": "Build an exploration center.",
+            "text": "¡Bien hecho! Pronto llegará más gente.\nConviene aprender más sobre este mundo. Las ruinas alienígenas parecen interesantes. Construye un centro de exploración para investigarlas y quizá obtener recursos.[mobi]\nSi el juego te parece lento, usa el botón de velocidad que está abajo a la derecha.",
+            "quickText": "Construye un centro de exploración.",
             "nextGoal": "NowArrivingRegularly",
             "subGoals": [
                 {
@@ -97,14 +99,16 @@
                     "amount": 1
                 }
             ],
-            "planning": [{
-                "type": "SpawnCitizensFlyingSaucer",
-                "time": 1,
-                "amount": 4,
-                "ageRangeMin": 60,
-                "ageRangeMax": 64,
-                "world": 0
-            }],
+            "planning": [
+                {
+                    "type": "SpawnCitizensFlyingSaucer",
+                    "time": 1,
+                    "amount": 4,
+                    "ageRangeMin": 60,
+                    "ageRangeMax": 64,
+                    "world": 0
+                }
+            ],
             "unlocks": [
                 "ExplorationCentre"
             ],
@@ -113,8 +117,8 @@
         {
             "name": "NowArrivingRegularly",
             "title": "",
-            "text": "New people will now start arriving regularly. Make sure to keep them fed and housed. Also, children can be born from now on. You can build a school for them if you want.[n]\nTo build up your city, you'll need lots of stone, so let's build one more stone mine.",
-            "quickText": "Build a second stone mine.",
+            "text": "A partir de ahora llegará gente con regularidad. Asegúrate de darles comida y vivienda. También podrán nacer niños; si quieres, construye una escuela para ellos.[n]\nNecesitarás mucha piedra para ampliar la ciudad. Construye otra mina.",
+            "quickText": "Construye una segunda mina de piedra.",
             "nextGoal": "StoneMineUpgrade",
             "subGoals": [
                 {
@@ -147,14 +151,18 @@
                     "world": 0
                 }
             ],
-            "unlocks": ["School"],
-            "flags": { "disableRewardedAd": false }
+            "unlocks": [
+                "School"
+            ],
+            "flags": {
+                "disableRewardedAd": false
+            }
         },
         {
             "name": "StoneMineUpgrade",
             "title": "",
-            "text": "[c]Your stone miners have good equipment thanks to the Better Pickaxes upgrade. Great job![/][n]Your stone miners are currently working with low-quality mining equipment. Better pickaxes would improve their mining speed. Upgrade at least one of your stone mines. To do so, [nonmobi]click[mobi]tap[/] on the stone mine, then on the Better Pickaxes upgrade.",
-            "quickText": "Upgrade a stone mine with better pickaxes.",
+            "text": "[c]Tus mineros tienen buen equipo gracias a la mejora Mejores picos. ¡Bien hecho![/][n]Los mineros tienen herramientas de baja calidad. Mejora al menos una de tus minas. Para hacerlo, [nonmobi]haz clic[mobi]toca[/] en la mina y elige Mejores picos.",
+            "quickText": "Mejora una mina de piedra con mejores picos.",
             "nextGoal": "Happiness",
             "subGoals": [
                 {
@@ -167,8 +175,8 @@
         {
             "name": "Happiness",
             "title": "",
-            "text": "Now that you've got a pretty good economy, it's time to focus on your citizens' wellbeing for a bit. Not that there's no economic advantage to that at all, as happy citizens work faster. To make them more happy, let's build a pub. Also, make sure you have at least 10 food.",
-            "quickText": "Build a pub and have at least 10 food.",
+            "text": "Ahora que tienes una buena economía, ocúpate del bienestar de tus habitantes. Cuando están felices, trabajan más rápido. Construye un bar y procura tener al menos 10 unidades de comida.",
+            "quickText": "Construye un bar y reúne al menos 10 de comida.",
             "nextGoal": "BuildMachinePartsFactory",
             "subGoals": [
                 {
@@ -183,13 +191,18 @@
                     "amount": 1
                 }
             ],
-            "unlocks": ["buildingModes", "managementOptions", "Pub", "Park"]
+            "unlocks": [
+                "buildingModes",
+                "managementOptions",
+                "Pub",
+                "Park"
+            ]
         },
         {
             "name": "BuildMachinePartsFactory",
             "title": "",
-            "text": "Great job! Make sure there's actually someone working at the pub or it won't have any effect.\nThe city will need machines. [c]Fortunately, you looked ahead and have already built a machine parts factory.[/c][n]Let's build a machine parts factory to be able to construct them.[/n]",
-            "quickText": "Build a machine parts factory.",
+            "text": "¡Bien hecho! Asegúrate de que alguien trabaje en el bar para que surta efecto.\nLa ciudad necesitará máquinas. [c]Por suerte, te adelantaste y ya construiste una fábrica de piezas.[/c][n]Construye una fábrica de piezas para producirlas.[/n]",
+            "quickText": "Construye una fábrica de piezas.",
             "nextGoal": "GetMinHappiness",
             "flags": {
                 "disableDying": false,
@@ -209,8 +222,8 @@
         {
             "name": "GetMinHappiness",
             "title": "",
-            "text": "The machine parts factory uses lots of stone, so make sure you have enough! If you need stone for something else, just switch it off for a while.[n]\nIt's always nice to see happy faces, isn't it? Let's make sure the happiness in your city is at least 52. Just [nnonmobi]click[nmobi]tap[n] on the Happiness button if you'd like to see which areas could use improvement.[/n]",
-            "quickText": "Bring the happiness in your city above 52.",
+            "text": "La fábrica de piezas consume mucha piedra. ¡Asegúrate de tener suficiente! Si necesitas piedra para otra cosa, apágala un rato.[n]\nEs agradable ver caras felices. Sube la felicidad de la ciudad a 52 como mínimo. [nnonmobi]Haz clic[nmobi]Toca[n] en el botón de felicidad para ver qué podrías mejorar.[/n]",
+            "quickText": "Alcanza 52 de felicidad en tu ciudad.",
             "nextGoal": "BuildStoneTeleporter",
             "subGoals": [
                 {
@@ -218,13 +231,18 @@
                     "happiness": 52
                 }
             ],
-            "unlocks": ["Workshop", "ExperimentalFarm", "NightClub", "ModernRusticHome"]
+            "unlocks": [
+                "Workshop",
+                "ExperimentalFarm",
+                "NightClub",
+                "ModernRusticHome"
+            ]
         },
         {
             "name": "BuildStoneTeleporter",
             "title": "",
-            "text": "The amount of stone on this planet is quite limited. Fortunately, you've just thought of a way to solve that problem: a rock teleporter could teleport mineable rocks from elsewhere. Let's research and build one. You may want to build some labs to get more knowledge.",
-            "quickText": "Build a rock teleporter.",
+            "text": "La piedra de este mundo es limitada. Un teletransportador de rocas puede traer rocas para extraer más. Investiga y construye uno. Si te falta conocimiento, construye laboratorios.",
+            "quickText": "Construye un teletransportador de rocas.",
             "nextGoal": "BuildObservatory",
             "subGoals": [
                 {
@@ -233,13 +251,16 @@
                     "amount": 1
                 }
             ],
-            "unlocks": ["StoneTeleporter", "Laboratory"]
+            "unlocks": [
+                "StoneTeleporter",
+                "Laboratory"
+            ]
         },
         {
             "name": "BuildObservatory",
             "title": "",
-            "text": "Well done! You'll never run out of stone now.\nYour population is growing quickly, and this world is quite small. It's probably a good idea to look for other worlds to colonize, so let's build an observatory.",
-            "quickText": "Build the observatory.",
+            "text": "¡Bien hecho! Ya no te quedarás sin piedra.\nTu población crece rápido y este mundo es pequeño. Construye un observatorio para buscar otros mundos que colonizar.",
+            "quickText": "Construye el observatorio.",
             "nextGoal": "Win",
             "subGoals": [
                 {
@@ -254,8 +275,8 @@
         },
         {
             "name": "Win",
-            "title": "Scenario Complete!",
-            "text": "Great job! Your scientists will now look for other worlds to colonize. You can play the next scenario to see what they'll find.\nIf you'd like to continue improving this city, you can always go to the next scenario later from the menu.",
+            "title": "¡Escenario completado!",
+            "text": "¡Buen trabajo! Ahora tus científicos buscarán otros mundos que colonizar. Juega el próximo escenario para ver qué encuentran.\nSi quieres seguir mejorando esta ciudad, podrás iniciar el próximo escenario desde el menú más adelante.",
             "quickText": "",
             "nextGoal": "",
             "nextStory": "multipleWorlds",
@@ -270,7 +291,7 @@
                 "ModernArtMuseum"
             ],
             "flags": {
-                "demoText": "\n\nAlso, if you like this demo of The Final Earth 2, please wishlist the full version so you'll be notified when it's released!"
+                "demoText": "\n\nSi te gusta esta demo de The Final Earth 2, agrega la versión completa a tu lista de deseados."
             }
         }
     ],
@@ -285,23 +306,64 @@
                 "height": 100
             },
             "seed": 1000,
-            "worldResources": [        
-                { "position": 0, "className": "Forest" },
-                { "position": 6, "className": "Rock" },
-                { "position": 7, "className": "Forest" },
-                { "position": 9, "className": "Rock" },
-                { "position": 12, "className": "AlienRuins" },
-                { "position": 14, "className": "Forest" },
-                { "position": 17, "className": "AlienRuins" } ,
-                { "position": 18, "className": "Rock" },
-                { "position": 19, "className": "Forest" },
-                { "position": 21, "className": "Forest" }
+            "worldResources": [
+                {
+                    "position": 0,
+                    "className": "Forest"
+                },
+                {
+                    "position": 6,
+                    "className": "Rock"
+                },
+                {
+                    "position": 7,
+                    "className": "Forest"
+                },
+                {
+                    "position": 9,
+                    "className": "Rock"
+                },
+                {
+                    "position": 12,
+                    "className": "AlienRuins"
+                },
+                {
+                    "position": 14,
+                    "className": "Forest"
+                },
+                {
+                    "position": 17,
+                    "className": "AlienRuins"
+                },
+                {
+                    "position": 18,
+                    "className": "Rock"
+                },
+                {
+                    "position": 19,
+                    "className": "Forest"
+                },
+                {
+                    "position": 21,
+                    "className": "Forest"
+                }
             ],
             "buildingStacks": [
-                { "position": 3, "classNames": ["LandedExplorationShip"] }
+                {
+                    "position": 3,
+                    "classNames": [
+                        "LandedExplorationShip"
+                    ]
+                }
             ],
             "citizens": [
-                { "amount": 3, "ageRangeMin": 60, "ageRangeMax": 64, "minX": 60, "maxX": 80 }
+                {
+                    "amount": 3,
+                    "ageRangeMin": 60,
+                    "ageRangeMax": 64,
+                    "minX": 60,
+                    "maxX": 80
+                }
             ]
         }
     ],
