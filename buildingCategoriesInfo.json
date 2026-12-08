@@ -1,37 +1,44 @@
 [
     {
         "name": "Houses",
-        "description": "Build houses for your citizens to live in.",
-        "image": "spr_icon_houses"
+        "description": "Construye viviendas para tus habitantes.",
+        "image": "spr_icon_houses",
+        "displayName": "Viviendas"
     },
     {
         "name": "Production",
-        "description": "Build production buildings to get more resources.",
-        "image": "spr_icon_work"
+        "description": "Construye edificios de producción para obtener recursos.",
+        "image": "spr_icon_work",
+        "displayName": "Producción"
     },
     {
         "name": "Services",
-        "description": "Services help people, improving their lives.",
-        "image": "spr_icon_services"
+        "description": "Los servicios ayudan a la gente y mejoran su calidad de vida.",
+        "image": "spr_icon_services",
+        "displayName": "Servicios"
     },
     {
         "name": "Entertainment",
-        "description": "Build entertainment to keep your citizens happy.",
-        "image": "spr_icon_entertainment"
+        "description": "Construye espacios de ocio para que tus habitantes estén felices.",
+        "image": "spr_icon_entertainment",
+        "displayName": "Entretenimiento"
     },
     {
         "name": "Transportation",
-        "description": "Build transportation to let citizens move on and between worlds quickly.",
-        "image": "spr_icon_transport"
+        "description": "Construye transporte para moverte rápidamente dentro de un mundo o entre varios.",
+        "image": "spr_icon_transport",
+        "displayName": "Transporte"
     },
     {
         "name": "Unique Buildings",
-        "description": "Only one of each of these special buildings can be built.",
-        "image": "spr_icon_specialbuildings"
+        "description": "Solo puedes construir una unidad de cada edificio especial.",
+        "image": "spr_icon_specialbuildings",
+        "displayName": "Edificios únicos"
     },
     {
         "name": "Decoration & Nature",
-        "description": "Place decoration on the ground, and plant forests.",
-        "image": "spr_nature"
+        "description": "Decora el suelo y planta bosques.",
+        "image": "spr_nature",
+        "displayName": "Decoración y naturaleza"
     }
 ]
