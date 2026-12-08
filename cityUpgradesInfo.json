@@ -1,8 +1,8 @@
 [
     {
         "className": "UniverseMapping",
-        "name": "Precise Universe Mapping",
-        "description": "Rock Teleporters teleport bigger meteoroids.",
+        "name": "Cartografía precisa del universo",
+        "description": "Los teletransportadores de rocas atraen meteoroides más grandes.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -10,10 +10,10 @@
         "knowledge": 25000,
         "unlockedByDefault": true
     },
-    {   
+    {
         "className": "OptimizedChipLayouts",
-        "name": "Optimized Chip Layouts",
-        "description": "Computer Chip Factories work 33% faster.",
+        "name": "Diseños de chips optimizados",
+        "description": "Las fábricas de chips trabajan un 33 % más rápido.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -23,8 +23,8 @@
     },
     {
         "className": "MedicalMachineLearning",
-        "name": "Medical Machine Learning",
-        "description": "Makes your citizens live longer.",
+        "name": "Aprendizaje automático para medicina",
+        "description": "Tus habitantes viven más.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -32,10 +32,10 @@
         "knowledge": 100000,
         "unlockedByDefault": true
     },
-    {   
+    {
         "className": "SpaciousLiving",
-        "name": "Spacious Living",
-        "description": "Improves the house quality of all Spacious Houses by 15.",
+        "name": "Viviendas más amplias",
+        "description": "Aumenta en 15 la calidad de todas las casas amplias.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -43,10 +43,10 @@
         "knowledge": 250,
         "unlockedByDefault": true
     },
-    {   
+    {
         "className": "SlimyLiving",
-        "name": "Slimy Living",
-        "description": "Improves the house quality of all Alien Houses by 25. Also unlocks a building upgrade for them.",
+        "name": "Hogares viscosos",
+        "description": "Aumenta en 25 la calidad de las casas alienígenas y desbloquea una mejora para ellas.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -54,10 +54,10 @@
         "knowledge": 500,
         "unlockedByDefault": false
     },
-    {   
+    {
         "className": "SecretiveLiving",
-        "name": "Secretive Living",
-        "description": "Improves the house quality of the Secret Society of the Key by 25.",
+        "name": "Vivienda secreta",
+        "description": "Aumenta en 25 la calidad de la vivienda de la Sociedad Secreta de la Llave.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -66,10 +66,10 @@
         "unlockedByDefault": false,
         "notUnlockedWithAll": true
     },
-    {   
+    {
         "className": "MechanicalLiving",
-        "name": "Mechanical Living",
-        "description": "Adds capacity for one more resident in all Mechanical Houses and Tinkerers' Houses.",
+        "name": "Vivienda mecánica",
+        "description": "Agrega espacio para una persona en todas las casas mecánicas y de inventores.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -77,10 +77,10 @@
         "knowledge": 8000,
         "unlockedByDefault": false
     },
-    {   
+    {
         "className": "SuperSpaciousLiving",
-        "name": "Societal Living",
-        "description": "Adds capacity for one more resident in all Spacious Houses.",
+        "name": "Vida comunitaria",
+        "description": "Agrega espacio para una persona en todas las casas amplias.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -90,8 +90,8 @@
     },
     {
         "className": "BirthControl",
-        "name": "Birth Control",
-        "description": "Allows you to decrease or increase the population growth.",
+        "name": "Control de natalidad",
+        "description": "Permite reducir o aumentar el crecimiento de la población.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -101,8 +101,8 @@
     },
     {
         "className": "BuildingRecycling",
-        "name": "Building Recycling",
-        "description": "When you destroy a building, you get back half its cost.",
+        "name": "Reciclaje de edificios",
+        "description": "Al demoler un edificio, recuperas la mitad de su costo.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -113,8 +113,8 @@
     },
     {
         "className": "BuildingRecycling2",
-        "name": "Smart Demolition (Currently: Building Recycling)",
-        "description": "When you destroy a building, you get back 75% of its cost (currently 50%).",
+        "name": "Demolición inteligente (actual: reciclaje de edificios)",
+        "description": "Al demoler un edificio, recuperas el 75 % de su costo (ahora es el 50 %).",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -125,10 +125,10 @@
     },
     {
         "className": "BuildingRecycling3",
-        "name": "Sustainable Building (Currently: Smart Demolition)",
-        "description": "When you destroy a building, you get back 90% of its cost (currently 75%).",
-        "nameIfNotDone": "Sustainable Building",
-        "descriptionIfNotDone": "When you destroy a building, you get back 90% of its cost.",
+        "name": "Construcción sostenible (actual: demolición inteligente)",
+        "description": "Al demoler un edificio, recuperas el 90 % de su costo (ahora es el 75 %).",
+        "nameIfNotDone": "Construcción sostenible",
+        "descriptionIfNotDone": "Al demoler un edificio, recuperas el 90 % de su costo.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -136,10 +136,10 @@
         "knowledge": 500,
         "unlockedByDefault": false
     },
-    {   
+    {
         "className": "ChipBinning",
-        "name": "Chip Binning",
-        "description": "Computer Chip Factories work 20% faster.",
+        "name": "Clasificación de chips",
+        "description": "Las fábricas de chips trabajan un 20 % más rápido.",
         "food": 0,
         "wood": 0,
         "stone": 0,
