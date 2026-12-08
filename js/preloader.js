@@ -2,7 +2,7 @@ window.useGamePack = true;
 if (window.gamePreloads == undefined) window.gamePreloads = [];
 if (window.gamePreloadsBefore == undefined) window.gamePreloadsBefore = [];
 if (window.useGamePack) {
-    window.gamePreloads.push("js/jspack.js");
+    window.gamePreloads.push("js/jspack.js?v=es-20261208");
 } else {
     window.gamePreloads.push("js/game_js.js");
     window.gamePreloads.push("js/pixi-sound.js");
@@ -22,6 +22,7 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
         loadingText.style.top = "50%";
         loadingText.style.transform = "translate(-50%, -50%)";
         loadingText.innerText = text;
+        loadingText.setAttribute("role", "status");
         loadingText.style.fontFamily = "Arial, sans-serif";
         loadingText.style.fontSize = "1.5em";
         loadingText.style.color = "#e0e0e0";
@@ -32,9 +33,7 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
     }
 
     var loadingExplainer;
-    var explainerTexts = ["Undiscovering Computers...", "Carefully Stacking Ancient Ruins...", "Calculating Space Ship Trajectories...", "Planting Trees...",
-        "Pixelating People...", "Wiring Supercomputers...", "Distributing Seeds...", "Arranging Light Shows...", "Making 'em Dance...", "Flattening Worlds...",
-        "Dotting Stars..."];
+    var explainerTexts = ["Preparando la colonia...", "Calculando trayectorias espaciales...", "Plantando árboles...", "Organizando los cultivos...", "Encendiendo las luces...", "Pintando el cielo de estrellas..."];
 
     window.createLoadingExplainer = function() {
         var loadingExText = document.createElement("P");
@@ -76,11 +75,15 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
     }
 
     window.removeLoadingExplainer = function() {
-        document.body.removeChild(loadingExplainer);
+        if (loadingExplainer && loadingExplainer.parentNode) {
+            loadingExplainer.parentNode.removeChild(loadingExplainer);
+        }
     }
     
     window.removeLoadingTextP = function(loadingTextP) {
-        document.body.removeChild(loadingTextP);
+        if (loadingTextP && loadingTextP.parentNode) {
+            loadingTextP.parentNode.removeChild(loadingTextP);
+        }
     }
 
     /* Preload the following:
@@ -89,24 +92,44 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
     <script src="js/pixi-sound.js"></script>
     <script src="js/game_js.js"></script> */
 
-    function loadJS(filename, then) {
-        var scriptelem = document.createElement('script');
-        scriptelem.setAttribute("src", filename);
-        document.getElementsByTagName('head')[0].appendChild(scriptelem);
-        scriptelem.onload = then;
-    }
-
-    var loadingText = createLoadingTextP("Loading...");
-
+    var spanish = document.documentElement.lang === "es" || /^es(?:-|$)/i.test(window.navigator.language || "");
+    var loadingText = createLoadingTextP(spanish ? "Cargando…" : "Loading…");
     createLoadingExplainer();
 
+    function showLoadError() {
+        removeLoadingTextP(loadingText);
+        removeLoadingExplainer();
+
+        var panel = document.createElement("div");
+        panel.style.cssText = "position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:1rem;text-align:center;background:#000;color:#eee;font:1rem Arial,sans-serif";
+        panel.setAttribute("lang", spanish ? "es" : "en");
+
+        var message = document.createElement("p");
+        message.setAttribute("role", "alert");
+        message.textContent = spanish
+            ? "No se pudo cargar un archivo del juego. Revisa tu conexión e inténtalo de nuevo."
+            : "A game file could not be loaded. Check your connection and try again.";
+        panel.appendChild(message);
+
+        var retry = document.createElement("button");
+        retry.type = "button";
+        retry.textContent = spanish ? "Reintentar" : "Try again";
+        retry.style.cssText = "min-height:44px;padding:.5rem 1rem;font:inherit;cursor:pointer";
+        retry.addEventListener("click", function () { window.location.reload(); });
+        panel.appendChild(retry);
+        document.body.appendChild(panel);
+    }
+
     function loadAdditionals() {
-        if (gamePreloads.length == 0) {
+        if (window.gamePreloads.length === 0) {
             removeLoadingTextP(loadingText);
-        } else {
-            var nextAdditionalPreload = window.gamePreloads.pop();
-            loadJS(nextAdditionalPreload, loadAdditionals);
+            return;
         }
+        var script = document.createElement("script");
+        script.onload = loadAdditionals;
+        script.onerror = showLoadError;
+        script.src = window.gamePreloads.pop();
+        document.head.appendChild(script);
     }
 
     loadAdditionals();
