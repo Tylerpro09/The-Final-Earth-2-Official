@@ -11,6 +11,9 @@ body {
 
 canvas {
     display: block;
+    /* Keep pixel-art edges sharp when the backing canvas is scaled. */
+    image-rendering: crisp-edges;
+    image-rendering: pixelated;
     top: 0;
     left: 0;
 }
@@ -42,4 +45,10 @@ html {
 	100% {
 		opacity: 0.8;
 	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .loadingExplainer {
+        animation: none;
+    }
 }
