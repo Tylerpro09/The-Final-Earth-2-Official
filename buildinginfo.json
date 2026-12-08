@@ -1,8 +1,8 @@
 [
     {
         "className": "NormalHouse",
-        "name": "House",
-        "description": "Your citizens will certainly appreciate a roof above their heads.",
+        "name": "Casa",
+        "description": "Tus habitantes agradecerán tener un techo sobre sus cabezas.",
         "food": 0,
         "wood": 4,
         "stone": 4,
@@ -16,8 +16,8 @@
     },
     {
         "className": "AlienHouse",
-        "name": "Alien House",
-        "description": "Five people can live in this strange home full of otherworldly technology.",
+        "name": "Casa alienígena",
+        "description": "Cinco personas pueden vivir en este extraño hogar lleno de tecnología de otro mundo.",
         "food": 10,
         "wood": 5,
         "stone": 0,
@@ -31,8 +31,8 @@
     },
     {
         "className": "ModernRusticHome",
-        "name": "Modern Rustic Home",
-        "description": "This rustic-looking house makes people think of Earth. The housing quality is increased by 15 if there are at least three other modern rustic homes or parks next to it.",
+        "name": "Casa rústica moderna",
+        "description": "Esta casa de aspecto rústico recuerda a la Tierra. La calidad de la vivienda aumenta en 15 si al lado hay al menos tres casas rústicas modernas o parques.",
         "food": 7,
         "wood": 10,
         "stone": 4,
@@ -44,15 +44,15 @@
         "quality": 70,
         "tooltipBottomIconInfo": [
             {
-                "text": "Range for quality increase check",
-                "texture": "spr_bonusrange_plus" 
+                "text": "Alcance para mejorar la calidad",
+                "texture": "spr_bonusrange_plus"
             }
         ]
     },
     {
         "className": "MechanicalHouse",
-        "name": "Mechanical House",
-        "description": "The mechanics and heating of this house need a Machine Parts Factory to function. The housing quality is increased by 50 if there is one next to it.",
+        "name": "Casa mecánica",
+        "description": "Su maquinaria y calefacción necesitan una fábrica de piezas. La calidad de la vivienda aumenta en 50 si tiene una al lado.",
         "food": 0,
         "wood": 10,
         "stone": 2,
@@ -67,16 +67,16 @@
         "quality": 30,
         "tooltipBottomIconInfo": [
             {
-                "text": "Range for quality increase check",
-                "texture": "spr_bonusrange_plus" 
+                "text": "Alcance para mejorar la calidad",
+                "texture": "spr_bonusrange_plus"
             }
         ],
         "showUnlockHint": "Build at least three Machine Parts Factories to unlock!"
     },
     {
         "className": "SpaciousHouse",
-        "name": "Spacious House",
-        "description": "A modern house with lots of space.",
+        "name": "Casa amplia",
+        "description": "Una casa moderna con mucho espacio.",
         "food": 0,
         "wood": 4,
         "stone": 0,
@@ -92,8 +92,8 @@
     },
     {
         "className": "CuttingEdgeHome",
-        "name": "Cutting-Edge House",
-        "description": "A hypermodern home filled with technology.",
+        "name": "Casa de última generación",
+        "description": "Un hogar ultramoderno repleto de tecnología.",
         "food": 0,
         "wood": 2,
         "stone": 0,
@@ -110,8 +110,8 @@
     },
     {
         "className": "ParkPod",
-        "name": "Park Pod",
-        "description": "A home in the middle of a park.",
+        "name": "Casa en el parque",
+        "description": "Un hogar en medio de un parque.",
         "food": 0,
         "wood": 50,
         "stone": 0,
@@ -128,8 +128,8 @@
     },
     {
         "className": "TinkerersHome",
-        "name": "Tinkerers' House",
-        "description": "This house is designed for makers and inventors. Residents earn extra education.",
+        "name": "Casa de inventores",
+        "description": "Diseñada para quienes disfrutan construir e inventar. Sus habitantes reciben educación adicional.",
         "food": 0,
         "wood": 100,
         "stone": 10,
@@ -145,8 +145,8 @@
     },
     {
         "className": "FarmHouse",
-        "name": "Community House",
-        "description": "This house gives a strong sense of community. Produces a small amount of food, wood or stone for each resident. Most upgrades don't apply to this production.",
+        "name": "Casa comunitaria",
+        "description": "Esta casa fomenta el espíritu de comunidad. Produce un poco de comida, madera o piedra por cada habitante. La mayoría de las mejoras no afectan esta producción.",
         "food": 100,
         "wood": 100,
         "stone": 100,
@@ -162,8 +162,8 @@
     },
     {
         "className": "BlossomHut",
-        "name": "Blossum Hut",
-        "description": "Residents of this hut will really flourish!",
+        "name": "Choza florida",
+        "description": "¡Los habitantes de esta choza florecerán!",
         "food": 100,
         "wood": 200,
         "stone": 0,
@@ -181,7 +181,7 @@
     {
         "className": "Villa",
         "name": "Villa",
-        "description": "A luxurious, modern villa complete with a private teleporter.",
+        "description": "Una villa moderna y lujosa con teletransportador privado.",
         "food": 1000,
         "wood": 1000,
         "stone": 0,
@@ -197,8 +197,8 @@
     },
     {
         "className": "FlowerPenthouse",
-        "name": "Flower Penthouse",
-        "description": "A lavish rooftop house. It makes residents live longer. It also comes with a private teleporter.",
+        "name": "Ático florido",
+        "description": "Un lujoso hogar en la azotea. Sus habitantes viven más y tienen un teletransportador privado.",
         "food": 2000,
         "wood": 3000,
         "stone": 0,
@@ -210,12 +210,14 @@
         "unlockedByDefault": false,
         "residents": 4,
         "quality": 100,
-        "specialInfo": ["rooftop"]
+        "specialInfo": [
+            "rooftop"
+        ]
     },
     {
         "className": "LandingSite",
-        "name": "Landing Pad",
-        "description": "The landing pad works like a bus stop in space. People can take a space ship from here to other landing pads. Can only be placed on the ground or on a rooftop.",
+        "name": "Plataforma de aterrizaje",
+        "description": "Funciona como una parada de autobús en el espacio. Desde aquí salen naves a otras plataformas. Solo se puede construir en el suelo o en una azotea.",
         "food": 0,
         "wood": 5,
         "stone": 10,
@@ -223,12 +225,14 @@
         "knowledge": 50,
         "category": "Transportation",
         "unlockedByDefault": true,
-        "specialInfo": ["rooftop"]
+        "specialInfo": [
+            "rooftop"
+        ]
     },
     {
         "className": "LandedExplorationShip",
-        "name": "Landed Exploration Ship",
-        "description": "Living in this exploration ship may not be very comfortable, but it's certainly very adventurous! Can only be placed on the ground or on a rooftop.",
+        "name": "Nave de exploración aterrizada",
+        "description": "Vivir en esta nave quizá no sea cómodo, ¡pero sobra aventura! Solo se puede colocar en el suelo o en una azotea.",
         "food": 0,
         "wood": 5,
         "stone": 10,
@@ -245,8 +249,8 @@
     },
     {
         "className": "HyperElevator",
-        "name": "Hyper Elevator",
-        "description": "Allows citizens to quickly go to elevators above and below in the same contiguous building. There may be other buildings in between the elevators.",
+        "name": "Hiperelevador",
+        "description": "Permite subir y bajar rápidamente entre elevadores de un mismo edificio continuo, aunque haya otras construcciones entre ellos.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -260,8 +264,8 @@
     },
     {
         "className": "Teleporter",
-        "name": "Teleporter",
-        "description": "The very fastest form of transportation. Allows citizens to instantly go to other teleporters.",
+        "name": "Teletransportador",
+        "description": "La forma más rápida de viajar. Lleva a los habitantes al instante a otros teletransportadores.",
         "food": 0,
         "wood": 4,
         "stone": 100,
@@ -274,8 +278,8 @@
     },
     {
         "className": "WoodcuttingCentre",
-        "name": "Woodcutting Center",
-        "description": "Woodcutters retrieve their materials here, then go to the nearest forest to cut wood.",
+        "name": "Centro maderero",
+        "description": "Los leñadores recogen sus herramientas aquí y van al bosque más cercano a cortar madera.",
         "food": 0,
         "wood": 0,
         "stone": 4,
@@ -288,8 +292,8 @@
     },
     {
         "className": "StoneMine",
-        "name": "Stone Mine",
-        "description": "Stone miners retrieve their materials here, then go to the nearest rock to mine stone.",
+        "name": "Mina de piedra",
+        "description": "Los mineros recogen sus herramientas aquí y van a la roca más cercana a extraer piedra.",
         "food": 0,
         "wood": 4,
         "stone": 0,
@@ -302,8 +306,8 @@
     },
     {
         "className": "IndoorFarm",
-        "name": "Indoor Farm",
-        "description": "Crops can be grown here to produce food.",
+        "name": "Granja de interior",
+        "description": "Aquí se cultivan alimentos.",
         "food": 0,
         "wood": 6,
         "stone": 3,
@@ -317,8 +321,8 @@
     },
     {
         "className": "ExplorationCentre",
-        "name": "Exploration Center",
-        "description": "Explore alien ruins to gain knowledge, resources and special bonuses. When all ruins have been explored, workers will investigate their findings to gain more knowledge.",
+        "name": "Centro de exploración",
+        "description": "Explora ruinas alienígenas para obtener conocimiento, recursos y bonificaciones. Cuando terminen de explorarlas, los trabajadores investigarán sus hallazgos para adquirir más conocimiento.",
         "food": 0,
         "wood": 8,
         "stone": 4,
@@ -331,8 +335,8 @@
     },
     {
         "className": "MachinePartsFactory",
-        "name": "Machine Parts Factory",
-        "description": "Produces machine parts from stone. Three stone is needed to make one machine part.",
+        "name": "Fábrica de piezas",
+        "description": "Fabrica piezas mecánicas a partir de piedra. Cada pieza requiere tres unidades de piedra.",
         "food": 0,
         "wood": 10,
         "stone": 35,
@@ -345,8 +349,8 @@
     },
     {
         "className": "Laboratory",
-        "name": "Lab",
-        "description": "Scientists gather knowledge here. Also has upgrades boosting adjacent farms and tree plantations.",
+        "name": "Laboratorio",
+        "description": "Los científicos generan conocimiento. Sus mejoras también benefician a las granjas y plantaciones de árboles adyacentes.",
         "food": 0,
         "wood": 10,
         "stone": 10,
@@ -358,15 +362,15 @@
         "jobs": 2,
         "tooltipBottomIconInfo": [
             {
-                "text": "Boost range for upgrades",
-                "texture": "spr_bonusrange_plus" 
+                "text": "Alcance de las mejoras",
+                "texture": "spr_bonusrange_plus"
             }
         ]
     },
     {
         "className": "TreePlantation",
-        "name": "Tree Plantation",
-        "description": "These trees are kept in an optimal environment and regrow faster than trees on the world surface. Woodcutters from a Woodcutting Center can help cut them down.",
+        "name": "Plantación de árboles",
+        "description": "Estos árboles crecen en condiciones óptimas y se recuperan más rápido que los de la superficie. Los leñadores pueden ayudar a talarlos.",
         "food": 0,
         "wood": 0,
         "stone": 10,
@@ -380,8 +384,8 @@
     },
     {
         "className": "StoneTeleporter",
-        "name": "Rock Teleporter",
-        "description": "Teleports meteoroids to your city. Miners from Stone Mines can then gather stone from them.",
+        "name": "Teletransportador de rocas",
+        "description": "Teletransporta meteoroides a tu ciudad. Los mineros pueden extraer piedra de ellos.",
         "food": 0,
         "wood": 30,
         "stone": 0,
@@ -395,8 +399,8 @@
     },
     {
         "className": "RefinedMetalFactory",
-        "name": "Refined Metals Factory",
-        "description": "Produces refined metals from stone. Five stone is needed to make one unit of refined metal.",
+        "name": "Fábrica de metales refinados",
+        "description": "Produce metales refinados a partir de piedra. Cada unidad de metal requiere cinco unidades de piedra.",
         "food": 0,
         "wood": 30,
         "stone": 90,
@@ -409,8 +413,8 @@
     },
     {
         "className": "ComputerChipFactory",
-        "name": "Computer Chip Factory",
-        "description": "Produces computer chips from refined metals. Seven units of refined metals are needed to make one computer chip.!unlocks",
+        "name": "Fábrica de chips",
+        "description": "Produce chips a partir de metales refinados. Cada chip requiere siete unidades de metal refinado.!unlocks",
         "food": 0,
         "wood": 0,
         "stone": 200,
@@ -424,8 +428,8 @@
     },
     {
         "className": "EcoFarm",
-        "name": "Eco Farm",
-        "description": "Produces food sustainably. Also generates a small amount of nature entertainment happiness.",
+        "name": "Granja ecológica",
+        "description": "Produce alimentos de forma sostenible. También genera un poco de felicidad por contacto con la naturaleza.",
         "food": 0,
         "wood": 10,
         "stone": 2,
@@ -440,8 +444,8 @@
     },
     {
         "className": "FarmByProductProcessor",
-        "name": "Farm By-Product Processor",
-        "description": "Produces wood for each adjacent farm. Each farm only produces enough by-products for one By-Product Processor.",
+        "name": "Procesadora de residuos agrícolas",
+        "description": "Produce madera por cada granja adyacente. Cada granja genera residuos suficientes para una sola procesadora.",
         "food": 0,
         "wood": 200,
         "stone": 0,
@@ -454,15 +458,15 @@
         "jobs": 2,
         "tooltipBottomIconInfo": [
             {
-                "text": "Processing Range",
-                "texture": "spr_bonusrange_plus" 
+                "text": "Alcance de procesamiento",
+                "texture": "spr_bonusrange_plus"
             }
         ]
     },
     {
         "className": "ExperimentationLab",
-        "name": "Experimentation Lab",
-        "description": "Scientists experiment with machine parts here. You earn five knowledge for every machine part used. This knowledge production is faster than with normal labs.\nRefined Metal Factories above and below this building work faster and use 10% less stone per unit of refined metal.",
+        "name": "Laboratorio experimental",
+        "description": "Los científicos experimentan con piezas mecánicas. Obtienes cinco puntos de conocimiento por pieza usada, más rápido que en los laboratorios normales.\nLas fábricas de metales refinados de arriba y abajo trabajan más rápido y usan un 10 % menos de piedra por unidad.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -476,16 +480,16 @@
         "jobs": 2,
         "tooltipBottomIconInfo": [
             {
-                "text": "Boost Range",
-                "texture": "spr_bonusrange_topbottom" 
+                "text": "Alcance de la bonificación",
+                "texture": "spr_bonusrange_topbottom"
             }
         ],
         "showUnlockHint": "Build twelve mechanical houses, ten refined metal factories and three computer chip factories to unlock!"
     },
     {
         "className": "CacaoFarm",
-        "name": "Cacao Farm",
-        "description": "Cacao is grown here. It can be used directly as food or to make chocolate.",
+        "name": "Granja de cacao",
+        "description": "Aquí se cultiva cacao. Se puede consumir directamente o usar para preparar chocolate.",
         "food": 0,
         "wood": 20,
         "stone": 5,
@@ -500,8 +504,8 @@
     },
     {
         "className": "ChocolateFactory",
-        "name": "Chocolate Factory",
-        "description": "This factory uses cacao to make chocolate.",
+        "name": "Fábrica de chocolate",
+        "description": "Usa cacao para producir chocolate.",
         "food": 0,
         "wood": 30,
         "stone": 20,
@@ -516,8 +520,8 @@
     },
     {
         "className": "School",
-        "name": "School",
-        "description": "Educates children, improving how effective they'll be at some jobs later.",
+        "name": "Escuela",
+        "description": "Educa a los niños para que en el futuro rindan mejor en algunos trabajos.",
         "food": 0,
         "wood": 20,
         "stone": 10,
@@ -530,8 +534,8 @@
     },
     {
         "className": "Library",
-        "name": "Library",
-        "description": "Improves the education of visitors of all ages.",
+        "name": "Biblioteca",
+        "description": "Mejora la educación de los visitantes de todas las edades.",
         "food": 0,
         "wood": 20,
         "stone": 10,
@@ -544,8 +548,8 @@
     },
     {
         "className": "HerbGarden",
-        "name": "Herb Garden",
-        "description": "Herbs and spices are grown here. They make food taste better, reducing the amount of food people need. Also has an extra effect depending on the herb type.",
+        "name": "Jardín de hierbas",
+        "description": "Cultiva hierbas y especias que mejoran el sabor de la comida, así que la gente necesita comer menos. También ofrece un beneficio según el tipo de hierba.",
         "food": 0,
         "wood": 20,
         "stone": 10,
@@ -560,8 +564,8 @@
     },
     {
         "className": "MedicalClinic",
-        "name": "Medical Clinic",
-        "description": "Helps people live longer and better.",
+        "name": "Clínica",
+        "description": "Ayuda a la gente a vivir más y mejor.",
         "food": 0,
         "wood": 10,
         "stone": 50,
@@ -576,8 +580,8 @@
     },
     {
         "className": "Pub",
-        "name": "Pub",
-        "description": "A great place for people to get together.",
+        "name": "Bar",
+        "description": "Un buen lugar para reunirse.",
         "food": 0,
         "wood": 12,
         "stone": 5,
@@ -590,8 +594,8 @@
     },
     {
         "className": "Restaurant",
-        "name": "Restaurant",
-        "description": "A cozy place with nice food.",
+        "name": "Restaurante",
+        "description": "Un lugar acogedor donde se come bien.",
         "food": 10,
         "wood": 30,
         "stone": 10,
@@ -605,8 +609,8 @@
     },
     {
         "className": "FactoryPub",
-        "name": "Factory Pub",
-        "description": "A charming little pub that doubles up as a refined metals factory.\nIt can't be boosted by Experimentation Labs, though.",
+        "name": "Bar industrial",
+        "description": "Un bar acogedor que también refina metales.\nNo recibe bonificaciones de los laboratorios experimentales.",
         "food": 0,
         "wood": 200,
         "stone": 50,
@@ -616,12 +620,12 @@
         "category": "Entertainment",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "jobs": 2 
+        "jobs": 2
     },
     {
         "className": "BlossomRestaurant",
-        "name": "Blossom Restaurant",
-        "description": "Dine under the beautiful tree blossom! If you build multiple restaurants on top of each other, people can sit on tree branches.",
+        "name": "Restaurante florido",
+        "description": "¡Come bajo los árboles en flor! Si construyes varios restaurantes uno sobre otro, los clientes podrán sentarse en las ramas.",
         "food": 500,
         "wood": 500,
         "stone": 0,
@@ -634,8 +638,8 @@
     },
     {
         "className": "Park",
-        "name": "Park",
-        "description": "A nice place to relax.",
+        "name": "Parque",
+        "description": "Un buen lugar para relajarse.",
         "food": 0,
         "wood": 20,
         "stone": 0,
@@ -648,8 +652,8 @@
     },
     {
         "className": "BotanicalGardens",
-        "name": "Botanical Gardens",
-        "description": "A nice garden full of exotic plants.",
+        "name": "Jardín botánico",
+        "description": "Un jardín lleno de plantas exóticas.",
         "food": 0,
         "wood": 25,
         "stone": 0,
@@ -663,8 +667,8 @@
     },
     {
         "className": "Aquarium",
-        "name": "Aquarium",
-        "description": "Dive in and swim with the fish!",
+        "name": "Acuario",
+        "description": "¡Zambúllete y nada con los peces!",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -679,8 +683,8 @@
     },
     {
         "className": "NightClub",
-        "name": "Nightclub",
-        "description": "Some people will have a lot of fun in this nightclub.",
+        "name": "Discoteca",
+        "description": "Un lugar donde mucha gente se la pasará bien.",
         "food": 0,
         "wood": 20,
         "stone": 60,
@@ -693,8 +697,8 @@
     },
     {
         "className": "ScrapyardNightClub",
-        "name": "Scrapyard Nightclub",
-        "description": "A nightclub full of strange luminous machines.",
+        "name": "Discoteca de chatarra",
+        "description": "Una discoteca llena de máquinas extrañas y luminosas.",
         "food": 0,
         "wood": 500,
         "stone": 0,
@@ -710,8 +714,8 @@
     },
     {
         "className": "ModernArtMuseum",
-        "name": "Modern Art Museum",
-        "description": "Abstract art by upcoming artists.",
+        "name": "Museo de arte moderno",
+        "description": "Arte abstracto de artistas emergentes.",
         "food": 0,
         "wood": 40,
         "stone": 40,
@@ -727,8 +731,8 @@
     },
     {
         "className": "StatueGarden",
-        "name": "Sculpture Garden",
-        "description": "A garden filled with art.",
+        "name": "Jardín de esculturas",
+        "description": "Un jardín lleno de arte.",
         "food": 0,
         "wood": 60,
         "stone": 40,
@@ -742,8 +746,8 @@
     },
     {
         "className": "BoardGameStore",
-        "name": "Board Game Store",
-        "description": "People love to play board games together.",
+        "name": "Tienda de juegos de mesa",
+        "description": "A la gente le encanta reunirse para jugar juegos de mesa.",
         "food": 0,
         "wood": 15,
         "stone": 5,
@@ -760,8 +764,8 @@
     },
     {
         "className": "Arcade",
-        "name": "Arcade",
-        "description": "Fun games for the whole family.",
+        "name": "Salón de videojuegos",
+        "description": "Juegos para toda la familia.",
         "food": 0,
         "wood": 20,
         "stone": 100,
@@ -777,8 +781,8 @@
     },
     {
         "className": "HoloGameHall",
-        "name": "Holo Game Hall",
-        "description": "Bring gaming into the future!",
+        "name": "Salón de juegos holográficos",
+        "description": "¡Lleva los videojuegos al futuro!",
         "food": 0,
         "wood": 100,
         "stone": 500,
@@ -792,8 +796,8 @@
     },
     {
         "className": "Workshop",
-        "name": "Workshop",
-        "description": "Makes all machine parts factories in your city work faster. Also, workers can gather knowledge or produce machine parts from wood.",
+        "name": "Taller",
+        "description": "Acelera todas las fábricas de piezas de la ciudad. Sus trabajadores también pueden generar conocimiento o fabricar piezas con madera.",
         "food": 0,
         "wood": 60,
         "stone": 0,
@@ -810,8 +814,8 @@
     },
     {
         "className": "ExperimentalFarm",
-        "name": "Experimental Farm",
-        "description": "Food is produced here. Also slightly increases the growth speed of crops in indoor farms.",
+        "name": "Granja experimental",
+        "description": "Produce alimentos y acelera un poco el crecimiento de los cultivos en granjas de interior.",
         "food": 0,
         "wood": 60,
         "stone": 30,
@@ -829,8 +833,8 @@
     },
     {
         "className": "Observatory",
-        "name": "Observatory",
-        "description": "Produces knowledge. Can only be placed on the ground or on a rooftop.",
+        "name": "Observatorio",
+        "description": "Genera conocimiento. Solo se puede construir en el suelo o en una azotea.",
         "food": 0,
         "wood": 30,
         "stone": 40,
@@ -848,8 +852,8 @@
     },
     {
         "className": "ArtColony",
-        "name": "Art Colony",
-        "description": "A house full of creativity. Generates art entertainment happiness.",
+        "name": "Colonia artística",
+        "description": "Una casa llena de creatividad que genera felicidad por el arte.",
         "food": 0,
         "wood": 90,
         "stone": 10,
@@ -870,8 +874,8 @@
     },
     {
         "className": "CityHall",
-        "name": "City Hall",
-        "description": "Allows you to implement city policies and to change the name of your city.",
+        "name": "Ayuntamiento",
+        "description": "Permite aplicar políticas y cambiar el nombre de tu ciudad.",
         "food": 100,
         "wood": 200,
         "stone": 100,
@@ -888,8 +892,8 @@
     },
     {
         "className": "StoneResearchCenter",
-        "name": "Mining Research Center",
-        "description": "Boosts stone production based on your knowledge production and the number of workers.",
+        "name": "Centro de investigación minera",
+        "description": "Aumenta la producción de piedra según el conocimiento que generas y el número de trabajadores.",
         "food": 0,
         "wood": 500,
         "stone": 0,
@@ -900,14 +904,16 @@
         "jobs": 4,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"],
+        "specialInfo": [
+            "unique"
+        ],
         "showUnlockHint": "Build at least 15 Stone Mines and three Rock Teleporters to unlock!",
         "additionalNoteForPeopleReadingThis": "You also need a Refined Metal Factory!"
     },
     {
         "className": "ComputerResearchCenter",
-        "name": "Computing Research Center",
-        "description": "Produces knowledge and allows you to research and build Computer Chip Factories.",
+        "name": "Centro de investigación informática",
+        "description": "Genera conocimiento y permite investigar y construir fábricas de chips.",
         "food": 0,
         "wood": 0,
         "stone": 100,
@@ -925,8 +931,8 @@
     },
     {
         "className": "LivingResearchCenter",
-        "name": "Living Research Center",
-        "description": "Upgrades for homes can be researched here. Also houses two people and produces knowledge.",
+        "name": "Centro de investigación habitacional",
+        "description": "Permite investigar mejoras para viviendas. Además, aloja a dos personas y genera conocimiento.",
         "food": 0,
         "wood": 100,
         "stone": 100,
@@ -946,8 +952,8 @@
     },
     {
         "className": "HackerHQ",
-        "name": "Hackers of the Bolt HQ",
-        "description": "These hardware hackers are actually really nice and helpful.\nThey spend most of their days tinkering around with computers and electronics. Some of their inventions are more useful than others.",
+        "name": "Sede de los hackers del perno",
+        "description": "Estos expertos en hardware son amables y ayudan mucho.\nPasan el día jugando con computadoras y aparatos electrónicos. Algunos de sus inventos son más útiles que otros.",
         "food": 0,
         "wood": 1000,
         "stone": 0,
@@ -967,8 +973,8 @@
     },
     {
         "className": "AlienDecryptor",
-        "name": "Alien Decryptor",
-        "description": "A specialized computer built to decrypt alien secrets.",
+        "name": "Descifrador alienígena",
+        "description": "Una computadora especializada en descifrar secretos alienígenas.",
         "food": 0,
         "wood": 0,
         "stone": 1000,
@@ -985,8 +991,8 @@
     },
     {
         "className": "EscapeRoom",
-        "name": "Lab Escape Room",
-        "description": "A challenging lab-themed escape room, which generates gaming entertainment happiness. It also has lasers!",
+        "name": "Sala de escape del laboratorio",
+        "description": "Un reto ambientado en un laboratorio que genera felicidad por los juegos. ¡También tiene láseres!",
         "food": 0,
         "wood": 1000,
         "stone": 0,
@@ -1003,8 +1009,8 @@
     },
     {
         "className": "Misdirector",
-        "name": "Misdirector",
-        "description": "Whenever someone uses a teleporter, there is a small chance they will be brought here instead. This will confuse them for a short while. This invention is not completely useless though: you will gain some knowledge each time.",
+        "name": "Desviador",
+        "description": "Al usar un teletransportador, existe una pequeña probabilidad de llegar aquí por error. La persona quedará confundida un rato, pero cada desvío genera conocimiento.",
         "food": 0,
         "wood": 400,
         "stone": 10000,
@@ -1019,7 +1025,7 @@
     },
     {
         "className": "TheContraption",
-        "name": "The Contraption",
+        "name": "El artefacto",
         "description": ".",
         "food": 0,
         "wood": 20000,
@@ -1038,8 +1044,8 @@
     },
     {
         "className": "SecretSocietyHouse",
-        "name": "Secret Society of the Key",
-        "description": "The Secret Society of the Key requests a place of residence. It can then give you tasks that you would be honored to complete.",
+        "name": "Sociedad Secreta de la Llave",
+        "description": "La Sociedad Secreta de la Llave pide una residencia. Si la obtiene, podrá encomendarte tareas que será un honor cumplir.",
         "food": 0,
         "wood": 3000,
         "stone": 1000,
@@ -1058,8 +1064,8 @@
     },
     {
         "className": "TheMachine",
-        "name": "The Machine",
-        "description": "Makes Secret Society of the Key members live forever. Also produces random resources every day.",
+        "name": "La Máquina",
+        "description": "Hace inmortales a los miembros de la Sociedad Secreta de la Llave. También produce recursos al azar cada día.",
         "food": 20000,
         "wood": 10000,
         "stone": 5000,
@@ -1075,8 +1081,8 @@
     },
     {
         "className": "BlossomHippieHQ",
-        "name": "Blossom Hippies Center",
-        "description": "These hippies love flowers, peace and music. They have a few tasks for you, if you don't mind.",
+        "name": "Centro de hippies floridos",
+        "description": "A estos hippies les encantan las flores, la paz y la música. Si quieres, tienen unas tareas para ti.",
         "food": 5000,
         "wood": 5000,
         "stone": 0,
@@ -1097,8 +1103,8 @@
     },
     {
         "className": "FestivalHQ",
-        "name": "Festival HQ",
-        "description": "Organize awesome festivals to entertain your citizens!",
+        "name": "Sede de festivales",
+        "description": "¡Organiza festivales para entretener a tus habitantes!",
         "food": 0,
         "wood": 100000,
         "stone": 0,
@@ -1115,8 +1121,8 @@
     },
     {
         "className": "Supercomputer",
-        "name": "Supercomputer",
-        "description": "Produces knowledge based on the amount of lab employees in your city. Also allows you to research some city upgrades.",
+        "name": "Supercomputadora",
+        "description": "Genera conocimiento según cuántas personas trabajan en laboratorios. También permite investigar algunas mejoras urbanas.",
         "food": 0,
         "wood": 0,
         "stone": 10000,
@@ -1126,12 +1132,14 @@
         "knowledge": 10000,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"]
+        "specialInfo": [
+            "unique"
+        ]
     },
     {
         "className": "TreeHuggerBase",
-        "name": "Tree Hugger Base",
-        "description": "Who wouldn't hug this tree?",
+        "name": "Base de los abrazadores de árboles",
+        "description": "¿Quién no abrazaría a este árbol?",
         "food": 100,
         "wood": 100,
         "stone": 0,
@@ -1141,7 +1149,9 @@
         "knowledge": 5000,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"],
+        "specialInfo": [
+            "unique"
+        ],
         "buttonBack": "spr_treehuggerbase",
         "residents": 3,
         "quality": 100,
@@ -1149,8 +1159,8 @@
     },
     {
         "className": "FossilMuseum",
-        "name": "Museum of Space Fossils",
-        "description": "Fossils found by the Fossil Detector are displayed here. Improves the education of visitors. Workers produce knowledge based on the number of fossils you found.",
+        "name": "Museo de fósiles espaciales",
+        "description": "Exhibe los fósiles hallados con el detector de fósiles y educa a los visitantes. Los trabajadores generan conocimiento según los fósiles que hayas encontrado.",
         "food": 0,
         "wood": 1000,
         "stone": 1000,
@@ -1160,14 +1170,16 @@
         "knowledge": 25000,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"],
+        "specialInfo": [
+            "unique"
+        ],
         "jobs": 3,
         "notUnlockedWithAll": true
     },
     {
         "className": "StatueOfHappiness",
-        "name": "Statue of Happiness",
-        "description": "Your citizens' reward for reaching 100 happiness!",
+        "name": "Estatua de la felicidad",
+        "description": "¡La recompensa de tus habitantes por llegar a 100 de felicidad!",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -1177,14 +1189,16 @@
         "knowledge": 0,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"],
+        "specialInfo": [
+            "unique"
+        ],
         "buttonBack": "spr_statueofhappiness_bg",
         "notUnlockedWithAll": true
     },
     {
         "className": "StatueOfTheKey",
-        "name": "Statue of the Key",
-        "description": "The birthday gift of a Secret Society of the Key member who reached the respectable age of 500!",
+        "name": "Estatua de la llave",
+        "description": "El regalo de cumpleaños de un miembro de la Sociedad Secreta de la Llave que cumplió nada menos que 500 años.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -1194,14 +1208,16 @@
         "knowledge": 0,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique"],
+        "specialInfo": [
+            "unique"
+        ],
         "buttonBack": "spr_statueofthekey_bg",
         "notUnlockedWithAll": true
     },
     {
         "className": "Beacon",
-        "name": "The Beacon",
-        "description": "Your citizens' reward for keeping them really happy for a while!",
+        "name": "El faro",
+        "description": "¡La recompensa por mantener muy felices a tus habitantes durante un tiempo!",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -1211,13 +1227,16 @@
         "knowledge": 0,
         "category": "Unique Buildings",
         "unlockedByDefault": false,
-        "specialInfo": ["unique", "rooftop"],
+        "specialInfo": [
+            "unique",
+            "rooftop"
+        ],
         "showUnlockHint": "Maintain :D or better happiness for at least fourteen days to unlock!",
         "notUnlockedWithAll": true
     },
     {
         "className": "ShadyHome",
-        "name": "Shady Home",
+        "name": "Casa sospechosa",
         "description": "",
         "food": 10,
         "wood": 0,
@@ -1236,7 +1255,7 @@
     },
     {
         "className": "UnknownBuilding",
-        "name": "Unknown Building",
+        "name": "Edificio desconocido",
         "description": "???",
         "food": 0,
         "wood": 0,
