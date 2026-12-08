@@ -1,72 +1,94 @@
 [
     {
         "name": "A New Beginning",
-        "description": "Earth is a wasteland. You built a space ship, but now food is running out. A tiny world is your only hope.",
+        "description": "La Tierra es un páramo. Construiste una nave espacial, pero la comida se está agotando. Un mundo minúsculo es tu única esperanza.",
         "link": "theLostShip",
-        "unlockedWithAll": true
+        "unlockedWithAll": true,
+        "displayName": "Un nuevo comienzo"
     },
     {
         "name": "An Interworld City",
-        "description": "When a world turns out to be way too small, you decide to build a city that crosses worlds.",
+        "description": "Cuando un mundo se queda demasiado pequeño, decides construir una ciudad que se extienda a otros mundos.",
         "link": "multipleWorlds",
-        "requirements": ["theLostShip"],
-        "unlockedWithAll": true
+        "requirements": [
+            "theLostShip"
+        ],
+        "unlockedWithAll": true,
+        "displayName": "Una ciudad entre mundos"
     },
     {
         "name": "Computerization",
-        "description": "Use computers to modernize a city.",
+        "description": "Usa computadoras para modernizar una ciudad.",
         "link": "computerization",
-        "requirements": ["thisIsNotFinished"]
+        "requirements": [
+            "thisIsNotFinished"
+        ],
+        "displayName": "Informatización"
     },
     {
         "name": "Hacking Alien Tech",
-        "description": "You discover some alien influences on your newest outpost.",
+        "description": "Descubres influencias alienígenas en tu colonia más reciente.",
         "link": "hackersandaliens",
-        "requirements": ["multipleWorlds"],
-        "unlockedWithAll": true
+        "requirements": [
+            "multipleWorlds"
+        ],
+        "unlockedWithAll": true,
+        "displayName": "Hackeo de tecnología alienígena"
     },
     {
         "name": "Free Play - Mega World",
-        "description": "Build the city of your dreams on this huge world!",
+        "description": "¡Construye la ciudad de tus sueños en este mundo enorme!",
         "link": "FreePlayMegaWorld",
-        "freePlay": true
+        "freePlay": true,
+        "displayName": "Modo libre: Mundo enorme"
     },
     {
         "name": "Free Play - Random Archipelago",
-        "description": "Construct a complex city on this random clique of worlds.",
+        "description": "Construye una ciudad compleja en un conjunto aleatorio de mundos.",
         "link": "FreePlayManyWorldsRandom",
-        "freePlay": true
+        "freePlay": true,
+        "displayName": "Modo libre: Archipiélago aleatorio"
     },
     {
         "name": "Free Play - Empty Canvas",
-        "description": "A huge, barren world that you can furnish to your desire, plus some small worlds filled with resources.",
+        "description": "Un mundo enorme y desolado que puedes decorar a tu gusto, con otros pequeños llenos de recursos.",
         "link": "FreePlayEmptyCanvas",
-        "freePlay": true
+        "freePlay": true,
+        "displayName": "Modo libre: Lienzo en blanco"
     },
     {
         "name": "Free Play - Divided",
-        "description": "Mind the gap! It separates forests and rocks.",
+        "description": "¡Cuidado con la brecha! Separa los bosques de las rocas.",
         "link": "FreePlayDivided",
-        "freePlay": true
+        "freePlay": true,
+        "displayName": "Modo libre: Mundo dividido"
     },
     {
         "name": "Free Play - Random Mini Worlds",
-        "description": "Countless tiny worlds, randomly placed in space.",
+        "description": "Incontables mundos diminutos distribuidos al azar por el espacio.",
         "link": "FreePlayRandomMiniWorlds",
-        "freePlay": true
+        "freePlay": true,
+        "displayName": "Modo libre: Minimundos aleatorios"
     },
     {
         "name": "Free Play - Giga",
-        "description": "Many tiny mini worlds, plus a huge mostly empty one!",
+        "description": "¡Muchos mundos diminutos y uno enorme casi vacío!",
         "link": "FreePlayRandomMiniWorldsAndEmptyCanvas",
-        "requirements": ["notDemo", "fullVersion"],
-        "freePlay": true
+        "requirements": [
+            "notDemo",
+            "fullVersion"
+        ],
+        "freePlay": true,
+        "displayName": "Modo libre: Giga"
     },
     {
         "name": "Free Play - Archipelago Classic",
-        "description": "Construct a complex city on this clique of worlds.",
+        "description": "Construye una ciudad compleja en este conjunto de mundos.",
         "link": "FreePlayManyWorlds",
-        "requirements": ["notDemo"],
-        "freePlay": true
+        "requirements": [
+            "notDemo"
+        ],
+        "freePlay": true,
+        "displayName": "Modo libre: Archipiélago clásico"
     }
 ]
