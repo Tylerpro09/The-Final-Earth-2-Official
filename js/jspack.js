@@ -623,7 +623,100 @@ ho.getRechargeUntil=function(){
     var saved=0;try{saved=Number(window.localStorage.getItem("tfe2_boost_ready_at"))||0;}catch(_){}
     return Math.max(ho.rechargeUntil||0,Number.isFinite(saved)?saved:0);
 };
+// Emergency deliveries are separate from the original Impulso and production stats.
+ho.emergencyAidSpecs=[
+    {key:"food",label:"comida",title:"Comida"},
+    {key:"wood",label:"madera",title:"Madera"},
+    {key:"stone",label:"piedra",title:"Piedra"}
+];
+ho.emergencyAidMinWait=10*60;
+ho.emergencyAidMaxWait=20*60;
+ho.emergencyAidCooldown=120e3;
+ho.emergencyAidReadyAt={};
+try{
+    var storedAid=JSON.parse(window.localStorage.getItem("tfe2_emergency_aid_ready_at")||"{}");
+    ho.emergencyAidSpecs.forEach(function(spec){
+        var until=Number(storedAid[spec.key]);
+        if(Number.isFinite(until)&&until>0)ho.emergencyAidReadyAt[spec.key]=until;
+    });
+}catch(_){}
 ho.prototype={
+    emergencyAidLimit:function(key){
+        if(key!=="food")return 5;
+        var population=this.simulation.citizens.length;
+        return population>0 ? Math.max(5,Math.ceil(population/2)) : 0;
+    },
+    emergencyAidAmount:function(key){
+        if(key==="wood")return 12;
+        if(key==="stone")return 10;
+        return Math.min(100,Math.max(12,Math.ceil(this.simulation.citizens.length/2)));
+    },
+    emergencyAidIsLow:function(key){
+        return this.city.materials[key]<this.emergencyAidLimit(key);
+    },
+    emergencyAidAvailable:function(key,now){
+        return this.emergencyAidIsLow(key)
+            && this.emergencyAidWaitFor && this.emergencyAidLowFor[key]>=this.emergencyAidWaitFor[key]
+            && now>=(ho.emergencyAidReadyAt[key]||0);
+    },
+    claimEmergencyAid:function(key){
+        if(!ho.emergencyAidSpecs.some(function(spec){return spec.key===key;}))return false;
+        var now=Date.now();
+        if(!this.emergencyAidAvailable(key,now))return false;
+        var amount=this.emergencyAidAmount(key),materials=this.city.materials;
+        ho.emergencyAidReadyAt[key]=now+ho.emergencyAidCooldown;
+        this.emergencyAidLowFor[key]=0;
+        delete this.emergencyAidWaitFor[key];
+        try{window.localStorage.setItem("tfe2_emergency_aid_ready_at",JSON.stringify(ho.emergencyAidReadyAt));}catch(_){}
+        if(key==="food")materials.set_food(materials.food+amount);
+        else materials[key]+=amount;
+        this.updateEmergencyAid(0);
+        return true;
+    },
+    createEmergencyAidButton:function(spec){
+        var manager=this,gui=this.city.gui,stage=gui.stage,parent=this.infoButtonParent;
+        var button=new Yn(gui,stage,parent,function(){manager.claimEmergencyAid(spec.key)},null,function(){
+            gui.tooltip.setText("Ayuda de emergencia: "+spec.title,
+                "Recibe "+manager.emergencyAidAmount(spec.key)+" de "+spec.label+" sin anuncios. Esta ayuda solo aparece cuando hay escasez y se recarga en dos minutos.");
+        },"spr_transparentbutton_info");
+        var mobile=gui.game.isMobile?3:0;
+        button.container.fillSecondarySize=!0;
+        button.container.padding={left:2+mobile,right:3+mobile,top:2+mobile,bottom:1+mobile};
+        button.container.updateSize();
+        button.container.addChild(new Kn(button.container,stage,new PIXI.Sprite(et.getTexture("spr_resource_"+spec.key))));
+        button.container.addChild(new Dr(button.container,stage,null,function(){
+            return "+"+manager.emergencyAidAmount(spec.key)+" "+spec.label;
+        },"Arial15",{left:1+(mobile?2:0),right:0,top:2,bottom:0}));
+        button.container.minWidth=20;
+        parent.insertChild(button,this.infoButtonShown?1:0);
+        return button;
+    },
+    updateEmergencyAid:function(t){
+        if(!this.emergencyAidLowFor)this.emergencyAidLowFor={};
+        if(!this.emergencyAidWaitFor)this.emergencyAidWaitFor={};
+        if(!this.emergencyAidButtons)this.emergencyAidButtons={};
+        var now=Date.now(),dt=this.city.pauseGame||this.city.simulationSpeed<.1 ? 0 : Math.min(4,Math.max(0,t));
+        for(var i=0;i<ho.emergencyAidSpecs.length;i++){
+            var spec=ho.emergencyAidSpecs[i],key=spec.key;
+            if(this.emergencyAidIsLow(key)){
+                if(dt>0&&!this.emergencyAidWaitFor[key]){
+                    this.emergencyAidWaitFor[key]=ho.emergencyAidMinWait+Math.floor(Math.random()*(ho.emergencyAidMaxWait-ho.emergencyAidMinWait+1));
+                }
+                this.emergencyAidLowFor[key]=Math.min(ho.emergencyAidMaxWait,(this.emergencyAidLowFor[key]||0)+dt);
+            }else{
+                this.emergencyAidLowFor[key]=0;
+                delete this.emergencyAidWaitFor[key];
+            }
+            if(!this.infoButtonParent)continue;
+            var button=this.emergencyAidButtons[key];
+            if(this.emergencyAidAvailable(key,now)){
+                if(!button)this.emergencyAidButtons[key]=this.createEmergencyAidButton(spec);
+            }else if(button){
+                this.infoButtonParent.removeChild(button);
+                delete this.emergencyAidButtons[key];
+            }
+        }
+    },
     setRecharge:function(){
         ho.rechargeUntil=Date.now()+ho.rechargeMs;
         this.rechargeReadyAt=ho.rechargeUntil;
@@ -644,13 +737,14 @@ ho.prototype={
             if(this.boostLeft===0)this.setRecharge();
         }
         this.currentGlobalBoostAmount=this.boostLeft>0?this.boostMultiplier:1;
+        this.updateEmergencyAid(t);
         if(this.infoButtonParent){
             var show=this.boostLeft>0||!this.disableRewardedAd;
             if(show&&!this.infoButtonShown){this.infoButtonShown=true;this.actuallyCreateBoostButton();}
             else if(!show&&this.infoButtonShown){this.infoButtonShown=false;this.infoButtonParent.removeChild(this.infoButton);this.infoButton=null;}
         }
     },
-    optionallyCreateExtraBoost:function(t){if(!(this.city.simulationSpeed<.1||this.city.pauseGame||this.city.game.isMobile));},getExtraBoostTypeText:function(){if(null==this.currentExtraBoostType)return"";switch(this.currentExtraBoostType._hx_index){case 0:return"¡Bonificación con el doble de duración!";case 1:return"¡Bonificación con el triple de duración!";case 2:return"¡El doble de recursos extra!";case 3:return"¡El triple de recursos extra!"}},getSpecialSuccessText:function(){if(null==this.claimedExtraBoostType)return"";switch(this.claimedExtraBoostType._hx_index){case 0:return"Obtuviste una bonificación especial. ¡Durará el doble!";case 1:return"Obtuviste una bonificación especial. ¡Durará el triple!";case 2:return"Obtuviste una bonificación especial. ¡Recibes el doble de recursos extra!";case 3:return"Obtuviste una bonificación especial. ¡Recibes el triple de recursos extra!"}},destroyExtraBoost:function(){null!=this.currentExtraBoostArrow&&(this.currentExtraBoostArrow.destroy(),this.currentExtraBoostArrow=null),this.currentExtraBoostLeft=0,this.currentExtraBoostType=null},createExtraBoost:function(){var t=this;if(null==this.currentExtraBoostArrow){this.currentExtraBoostArrow=new fr(this.city.gui,this.city.gui.stage,function(){return t.infoButtonShown?t.infoButton:null},function(){return!0},pr.DownHint),this.currentExtraBoostType=ro.fromArray([lo.DoubleBoost,lo.DoubleBoost,lo.DoubleBoost,lo.TripleBoost,lo.DoubleMaterialReward,lo.TripleMaterialReward]);this.currentExtraBoostArrow.addText(this.getExtraBoostTypeText()+" Tienes 16 segundos para reclamarla."),this.currentExtraBoostLeft=960}},boostAvailable:function(){return this.boostLeft<=0&&!this.disableRewardedAd&&this.rechargeSeconds()===0},createBoostButton:function(t,e,i){this.infoButtonParent=e},hideBoostButtonAfterGUIHide:function(){this.infoButtonParent=null,this.infoButtonShown=!1},actuallyCreateBoostButton:function(){var r=this,t=this.infoButtonParent,e=this.city.gui.stage,i=this.city.gui;this.infoButton=new qn(this.city.gui,e,t,function(){r.activateBoost()},function(){return r.boostLeft>0},function(){
+    optionallyCreateExtraBoost:function(t){if(!(this.city.simulationSpeed<.1||this.city.pauseGame||this.city.game.isMobile));},getExtraBoostTypeText:function(){if(null==this.currentExtraBoostType)return"";switch(this.currentExtraBoostType._hx_index){case 0:return"¡Bonificación con el doble de duración!";case 1:return"¡Bonificación con el triple de duración!";case 2:return"¡El doble de recursos extra!";case 3:return"¡El triple de recursos extra!"}},getSpecialSuccessText:function(){if(null==this.claimedExtraBoostType)return"";switch(this.claimedExtraBoostType._hx_index){case 0:return"Obtuviste una bonificación especial. ¡Durará el doble!";case 1:return"Obtuviste una bonificación especial. ¡Durará el triple!";case 2:return"Obtuviste una bonificación especial. ¡Recibes el doble de recursos extra!";case 3:return"Obtuviste una bonificación especial. ¡Recibes el triple de recursos extra!"}},destroyExtraBoost:function(){null!=this.currentExtraBoostArrow&&(this.currentExtraBoostArrow.destroy(),this.currentExtraBoostArrow=null),this.currentExtraBoostLeft=0,this.currentExtraBoostType=null},createExtraBoost:function(){var t=this;if(null==this.currentExtraBoostArrow){this.currentExtraBoostArrow=new fr(this.city.gui,this.city.gui.stage,function(){return t.infoButtonShown?t.infoButton:null},function(){return!0},pr.DownHint),this.currentExtraBoostType=ro.fromArray([lo.DoubleBoost,lo.DoubleBoost,lo.DoubleBoost,lo.TripleBoost,lo.DoubleMaterialReward,lo.TripleMaterialReward]);this.currentExtraBoostArrow.addText(this.getExtraBoostTypeText()+" Tienes 16 segundos para reclamarla."),this.currentExtraBoostLeft=960}},boostAvailable:function(){return this.boostLeft<=0&&!this.disableRewardedAd&&this.rechargeSeconds()===0},createBoostButton:function(t,e,i){this.infoButtonParent=e},hideBoostButtonAfterGUIHide:function(){this.infoButtonParent=null,this.infoButtonShown=!1,this.emergencyAidButtons={}},actuallyCreateBoostButton:function(){var r=this,t=this.infoButtonParent,e=this.city.gui.stage,i=this.city.gui;this.infoButton=new qn(this.city.gui,e,t,function(){r.activateBoost()},function(){return r.boostLeft>0},function(){
     if(r.boostLeft>0)i.tooltip.setText("Impulso","La producción de recursos está multiplicada por "+r.boostMultiplier+".","Impulso x"+r.boostMultiplier);
     else if(r.rechargeSeconds()>0)i.tooltip.setText("Impulso","Podrás activarlo otra vez cuando termine la recarga.","Recarga: "+r.rechargeLabel());
     else i.tooltip.setText("Impulso","Multiplica la producción por 2 o por 3. El x3 tiene un 20 % de probabilidad. Sin anuncios. Se recarga en un minuto al terminar.");
