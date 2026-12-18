@@ -494,6 +494,16 @@
         "unlockedByDefault": false
     },
     {
+        "className": "TreeNursery",
+        "name": "Vivero de esquejes",
+        "description": "Cada tarea de cuidado aporta un 50 % más al rebrote. El crecimiento natural y la madera obtenida por tala no cambian.",
+        "food": 0,
+        "wood": 10,
+        "stone": 8,
+        "machineParts": 4,
+        "knowledge": 40
+    },
+    {
         "className": "CulinaryHerbs",
         "name": "Hierbas culinarias",
         "description": "Aumenta la capacidad de los restaurantes a la izquierda y derecha del jardín.",

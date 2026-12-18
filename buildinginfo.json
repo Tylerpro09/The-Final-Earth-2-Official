@@ -441,7 +441,7 @@
         "specialInfo": [],
         "jobs": 2,
         "buttonBack": "spr_treeplantation_buttonback",
-        "guideFor": "Renueva la madera más rápido que los árboles de la superficie.",
+        "guideFor": "Los árboles se regeneran más rápido que en la superficie. Con el Vivero de esquejes, cada tarea de cuidado aporta un 50 % más al rebrote.",
         "guideAgainst": "Necesita trabajadores; los leñadores pueden ayudar en la tala."
     },
     {
