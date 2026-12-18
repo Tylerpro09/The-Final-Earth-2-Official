@@ -512,5 +512,15 @@
         "stone": 0,
         "machineParts": 0,
         "knowledge": 25
+    },
+    {
+        "className": "MunicipalPantry",
+        "name": "Despensa municipal",
+        "description": "Toda la colonia consume un 10 % menos de comida mientras exista el Ayuntamiento, sin penalizar la felicidad. No produce alimentos.",
+        "food": 0,
+        "wood": 60,
+        "stone": 40,
+        "machineParts": 8,
+        "knowledge": 100
     }
 ]

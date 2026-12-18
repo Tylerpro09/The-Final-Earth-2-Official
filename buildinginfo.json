@@ -1011,7 +1011,7 @@
             "unique"
         ],
         "jobs": 4,
-        "guideFor": "Permite aplicar políticas y cambiar el nombre de la ciudad.",
+        "guideFor": "Permite aplicar políticas y cambiar el nombre de la ciudad. La Despensa municipal ahorra un 10 % de comida.",
         "guideAgainst": "Es único y requiere una inversión de comida, madera y piedra."
     },
     {
