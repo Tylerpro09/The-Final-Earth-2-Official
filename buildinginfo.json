@@ -337,7 +337,7 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 6,
-        "guideFor": "Consigue piedra y ofrece 6 puestos de trabajo.",
+        "guideFor": "Consigue piedra y ofrece 6 puestos de trabajo. Recuperación de fragmentos hace que cada extracción agote menos el yacimiento.",
         "guideAgainst": "Necesita mineros y una fuente de piedra accesible."
     },
     {

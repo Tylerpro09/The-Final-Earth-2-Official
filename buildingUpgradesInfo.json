@@ -142,6 +142,16 @@
         "knowledge": 3
     },
     {
+        "className": "StoneRecovery",
+        "name": "Recuperación de fragmentos",
+        "description": "El yacimiento se agota un 25 % menos por cada extracción. La mina obtiene la misma cantidad de piedra por golpe y conserva los bonos de las otras mejoras.",
+        "food": 0,
+        "wood": 8,
+        "stone": 6,
+        "machineParts": 0,
+        "knowledge": 12
+    },
+    {
         "className": "BetterAxes",
         "name": "Mejores hachas",
         "description": "Obtienes un 20 % más de madera por cada acción de tala. Los árboles también se agotan más rápido.",
