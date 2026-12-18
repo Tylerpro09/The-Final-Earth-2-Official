@@ -142,6 +142,16 @@
         "knowledge": 3
     },
     {
+        "className": "BetterAxes",
+        "name": "Mejores hachas",
+        "description": "Obtienes un 20 % más de madera por cada acción de tala. Los árboles también se agotan más rápido.",
+        "food": 0,
+        "wood": 3,
+        "stone": 3,
+        "machineParts": 0,
+        "knowledge": 3
+    },
+    {
         "className": "AIMining",
         "name": "Minería asistida por IA",
         "description": "Aumenta la velocidad de extracción de piedra en un 30 %.",

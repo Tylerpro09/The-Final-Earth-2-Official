@@ -321,7 +321,7 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 4,
-        "guideFor": "Consigue madera y ofrece 4 puestos de trabajo.",
+        "guideFor": "Ofrece 4 puestos de trabajo. Mejores hachas aumenta un 20 % la madera obtenida por tala.",
         "guideAgainst": "Necesita leñadores y árboles accesibles."
     },
     {
