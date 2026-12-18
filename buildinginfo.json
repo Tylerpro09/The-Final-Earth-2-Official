@@ -412,6 +412,22 @@
         "guideAgainst": "Necesita científicos; los beneficios a otros edificios dependen de la cercanía."
     },
     {
+        "className": "GrapheneLab",
+        "name": "Laboratorio de grafeno",
+        "description": "Produce conocimiento y fabrica láminas de grafeno para las plataformas flotantes.",
+        "food": 0,
+        "wood": 20,
+        "stone": 30,
+        "machineParts": 12,
+        "knowledge": 100,
+        "category": "Production",
+        "unlockedByDefault": true,
+        "specialInfo": [],
+        "jobs": 2,
+        "guideFor": "Dos trabajadores producen conocimiento y grafeno. Cada lámina permite colocar una plataforma.",
+        "guideAgainst": "Consume 2 piedras por lámina. Sin personal o piedra, no produce grafeno."
+    },
+    {
         "className": "TreePlantation",
         "name": "Plantación de árboles",
         "description": "Estos árboles crecen en condiciones óptimas y se recuperan más rápido que los de la superficie. Los leñadores pueden ayudar a talarlos.",
