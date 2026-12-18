@@ -2,7 +2,7 @@
     {
         "className": "NormalHouse",
         "name": "Casa",
-        "description": "Tus habitantes agradecerán tener un techo sobre sus cabezas.",
+        "description": "Vivienda básica para los primeros habitantes de la colonia.",
         "food": 0,
         "wood": 4,
         "stone": 4,
@@ -12,7 +12,9 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "residents": 4,
-        "quality": 50
+        "quality": 50,
+        "guideFor": "Aloja a 4 habitantes con poco gasto inicial.",
+        "guideAgainst": "Calidad inicial de 50; no produce recursos."
     },
     {
         "className": "AlienHouse",
@@ -27,7 +29,9 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "residents": 5,
-        "quality": 55
+        "quality": 55,
+        "guideFor": "Aloja a 5 habitantes; calidad inicial de 55.",
+        "guideAgainst": "Cuesta comida y madera."
     },
     {
         "className": "ModernRusticHome",
@@ -47,7 +51,9 @@
                 "text": "Alcance para mejorar la calidad",
                 "texture": "spr_bonusrange_plus"
             }
-        ]
+        ],
+        "guideFor": "Calidad de 70 y un bono de 15 con tres construcciones compatibles al lado.",
+        "guideAgainst": "Solo aloja a 2; el bono depende de las casas rústicas modernas y los parques vecinos."
     },
     {
         "className": "MechanicalHouse",
@@ -71,7 +77,9 @@
                 "texture": "spr_bonusrange_plus"
             }
         ],
-        "showUnlockHint": "Build at least three Machine Parts Factories to unlock!"
+        "showUnlockHint": "Build at least three Machine Parts Factories to unlock!",
+        "guideFor": "Aloja a 4; una fábrica de piezas vecina aumenta su calidad en 50.",
+        "guideAgainst": "Sin fábrica vecina, la calidad inicial es de solo 30."
     },
     {
         "className": "SpaciousHouse",
@@ -88,7 +96,9 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "residents": 6,
-        "quality": 60
+        "quality": 60,
+        "guideFor": "Aloja a 6 habitantes en una sola construcción.",
+        "guideAgainst": "Necesita metal refinado para construirse."
     },
     {
         "className": "CuttingEdgeHome",
@@ -106,12 +116,14 @@
         "specialInfo": [],
         "residents": 4,
         "quality": 75,
-        "showUnlockHint": "Build the Living Research Center to unlock!"
+        "showUnlockHint": "Build the Living Research Center to unlock!",
+        "guideFor": "Aloja a 4 con calidad inicial de 75.",
+        "guideAgainst": "Requiere materiales avanzados, incluido un chip."
     },
     {
         "className": "ParkPod",
         "name": "Casa en el parque",
-        "description": "Un hogar en medio de un parque.",
+        "description": "Vivienda individual integrada a un parque.",
         "food": 0,
         "wood": 50,
         "stone": 0,
@@ -124,7 +136,9 @@
         "specialInfo": [],
         "residents": 1,
         "quality": 100,
-        "buttonBack": "spr_parkpod_buttonback"
+        "buttonBack": "spr_parkpod_buttonback",
+        "guideFor": "Da a su habitante una vivienda de calidad 100.",
+        "guideAgainst": "Solo aloja a 1 y cuesta 50 de madera."
     },
     {
         "className": "TinkerersHome",
@@ -141,7 +155,9 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "residents": 4,
-        "quality": 80
+        "quality": 80,
+        "guideFor": "Aloja a 4 y les da educación adicional.",
+        "guideAgainst": "Requiere piezas mecánicas y chips."
     },
     {
         "className": "FarmHouse",
@@ -158,12 +174,14 @@
         "specialInfo": [],
         "residents": 5,
         "quality": 85,
-        "buttonBack": "spr_communityhouse_buttonback"
+        "buttonBack": "spr_communityhouse_buttonback",
+        "guideFor": "Aloja a 5 y genera algo de comida, madera o piedra por habitante.",
+        "guideAgainst": "La mayoría de las mejoras no aumentan esos recursos."
     },
     {
         "className": "BlossomHut",
         "name": "Choza florida",
-        "description": "¡Los habitantes de esta choza florecerán!",
+        "description": "Vivienda pequeña rodeada de flores.",
         "food": 100,
         "wood": 200,
         "stone": 0,
@@ -176,7 +194,9 @@
         "residents": 2,
         "quality": 100,
         "buttonBack": "spr_bloomhut_buttonback",
-        "showUnlockHint": "Build ten blossom restaurants to unlock!"
+        "showUnlockHint": "Build ten blossom restaurants to unlock!",
+        "guideFor": "Ofrece calidad 100 a sus habitantes.",
+        "guideAgainst": "Solo tiene 2 plazas."
     },
     {
         "className": "Villa",
@@ -193,7 +213,9 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "residents": 5,
-        "quality": 100
+        "quality": 100,
+        "guideFor": "Aloja a 5 con calidad 100 y tiene teletransportador privado.",
+        "guideAgainst": "Construirla consume muchos recursos, incluidos 16 chips."
     },
     {
         "className": "FlowerPenthouse",
@@ -212,7 +234,9 @@
         "quality": 100,
         "specialInfo": [
             "rooftop"
-        ]
+        ],
+        "guideFor": "Aloja a 4, alarga su vida y ofrece teletransporte privado.",
+        "guideAgainst": "Se coloca en la superficie o una azotea y requiere muchos recursos."
     },
     {
         "className": "LandingSite",
@@ -227,7 +251,9 @@
         "unlockedByDefault": true,
         "specialInfo": [
             "rooftop"
-        ]
+        ],
+        "guideFor": "Conecta plataformas mediante naves.",
+        "guideAgainst": "Necesita otra plataforma para viajar; va en el suelo o una azotea."
     },
     {
         "className": "LandedExplorationShip",
@@ -245,7 +271,9 @@
             "unique"
         ],
         "residents": 3,
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Sirve de vivienda para 3 habitantes.",
+        "guideAgainst": "Es única y requiere el suelo o una azotea."
     },
     {
         "className": "HyperElevator",
@@ -260,7 +288,9 @@
         "category": "Transportation",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "showUnlockHint": "Have at least 200 citizens to unlock!"
+        "showUnlockHint": "Have at least 200 citizens to unlock!",
+        "guideFor": "Agiliza el transporte vertical en una torre.",
+        "guideAgainst": "Necesita otro hiperelevador en la misma estructura continua."
     },
     {
         "className": "Teleporter",
@@ -274,7 +304,9 @@
         "knowledge": 4000,
         "category": "Transportation",
         "unlockedByDefault": false,
-        "specialInfo": []
+        "specialInfo": [],
+        "guideFor": "Traslada habitantes al instante entre teletransportadores.",
+        "guideAgainst": "Un teletransportador solo no conecta destinos; construirlos es caro."
     },
     {
         "className": "WoodcuttingCentre",
@@ -288,7 +320,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 4
+        "jobs": 4,
+        "guideFor": "Consigue madera y ofrece 4 puestos de trabajo.",
+        "guideAgainst": "Necesita leñadores y árboles accesibles."
     },
     {
         "className": "StoneMine",
@@ -302,7 +336,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 6
+        "jobs": 6,
+        "guideFor": "Consigue piedra y ofrece 6 puestos de trabajo.",
+        "guideAgainst": "Necesita mineros y una fuente de piedra accesible."
     },
     {
         "className": "IndoorFarm",
@@ -317,7 +353,9 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 2,
-        "buttonBack": "spr_indoorfarm_buttonback"
+        "buttonBack": "spr_indoorfarm_buttonback",
+        "guideFor": "Produce comida dentro de la colonia.",
+        "guideAgainst": "Necesita trabajadores; tiene 2 puestos."
     },
     {
         "className": "ExplorationCentre",
@@ -331,7 +369,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 3
+        "jobs": 3,
+        "guideFor": "La exploración aporta recursos y bonificaciones; luego puede seguir generando conocimiento.",
+        "guideAgainst": "Necesita trabajadores y las ruinas no dan hallazgos para siempre."
     },
     {
         "className": "MachinePartsFactory",
@@ -345,7 +385,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 2
+        "jobs": 2,
+        "guideFor": "Produce las piezas que necesitas para edificios avanzados.",
+        "guideAgainst": "Usa 3 de piedra por pieza y requiere trabajadores."
     },
     {
         "className": "Laboratory",
@@ -365,7 +407,9 @@
                 "text": "Alcance de las mejoras",
                 "texture": "spr_bonusrange_plus"
             }
-        ]
+        ],
+        "guideFor": "Genera conocimiento y sus mejoras benefician a granjas y plantaciones vecinas.",
+        "guideAgainst": "Necesita científicos; los beneficios a otros edificios dependen de la cercanía."
     },
     {
         "className": "TreePlantation",
@@ -380,7 +424,9 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 2,
-        "buttonBack": "spr_treeplantation_buttonback"
+        "buttonBack": "spr_treeplantation_buttonback",
+        "guideFor": "Renueva la madera más rápido que los árboles de la superficie.",
+        "guideAgainst": "Necesita trabajadores; los leñadores pueden ayudar en la tala."
     },
     {
         "className": "StoneTeleporter",
@@ -395,7 +441,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Aporta una fuente adicional de piedra mediante meteoroides.",
+        "guideAgainst": "Necesitas mineros para extraer la piedra de los meteoroides."
     },
     {
         "className": "RefinedMetalFactory",
@@ -409,7 +457,9 @@
         "category": "Production",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 2
+        "jobs": 2,
+        "guideFor": "Produce metal refinado para edificios y fábricas avanzadas.",
+        "guideAgainst": "Consume 5 de piedra por unidad y necesita trabajadores."
     },
     {
         "className": "ComputerChipFactory",
@@ -424,7 +474,9 @@
         "category": "Production",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "jobs": 3
+        "jobs": 3,
+        "guideFor": "Produce chips para construcciones avanzadas.",
+        "guideAgainst": "Usa 7 de metal refinado por chip y necesita trabajadores."
     },
     {
         "className": "EcoFarm",
@@ -440,7 +492,9 @@
         "specialInfo": [],
         "jobs": 3,
         "showUnlockHint": "Build an Experimental Farm and ten Botanical Gardens to unlock!",
-        "buttonBack": "spr_ecofarm_buttonback"
+        "buttonBack": "spr_ecofarm_buttonback",
+        "guideFor": "Produce comida y aporta algo de felicidad por contacto con la naturaleza.",
+        "guideAgainst": "Necesita trabajadores; se desbloquea con una granja experimental y diez jardines botánicos."
     },
     {
         "className": "FarmByProductProcessor",
@@ -461,7 +515,9 @@
                 "text": "Alcance de procesamiento",
                 "texture": "spr_bonusrange_plus"
             }
-        ]
+        ],
+        "guideFor": "Aprovecha los residuos de granjas vecinas para producir madera.",
+        "guideAgainst": "Sin granjas vecinas no funciona; cada granja abastece a una sola procesadora."
     },
     {
         "className": "ExperimentationLab",
@@ -484,7 +540,9 @@
                 "texture": "spr_bonusrange_topbottom"
             }
         ],
-        "showUnlockHint": "Build twelve mechanical houses, ten refined metal factories and three computer chip factories to unlock!"
+        "showUnlockHint": "Build twelve mechanical houses, ten refined metal factories and three computer chip factories to unlock!",
+        "guideFor": "Genera 5 de conocimiento por pieza y mejora las fábricas de metal justo arriba y abajo.",
+        "guideAgainst": "Consume piezas mecánicas; la bonificación solo llega a esas dos posiciones."
     },
     {
         "className": "CacaoFarm",
@@ -500,7 +558,9 @@
         "specialInfo": [],
         "jobs": 2,
         "showUnlockHint": "(this building has been scrapped earlier in development)",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "El cacao se puede consumir o transformar en chocolate.",
+        "guideAgainst": "Edificio descartado; no se desbloquea normalmente."
     },
     {
         "className": "ChocolateFactory",
@@ -516,7 +576,9 @@
         "specialInfo": [],
         "jobs": 2,
         "showUnlockHint": "(this building has been scrapped earlier in development)",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Convierte cacao en chocolate.",
+        "guideAgainst": "Edificio descartado; no se desbloquea normalmente."
     },
     {
         "className": "School",
@@ -530,7 +592,9 @@
         "category": "Services",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Educa a los niños y mejora su rendimiento futuro en algunos trabajos.",
+        "guideAgainst": "Requiere personal y no beneficia de inmediato a los adultos."
     },
     {
         "className": "Library",
@@ -544,7 +608,9 @@
         "category": "Services",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Mejora la educación de visitantes de todas las edades.",
+        "guideAgainst": "Necesita personal y que los habitantes la visiten."
     },
     {
         "className": "HerbGarden",
@@ -560,7 +626,9 @@
         "specialInfo": [],
         "jobs": 2,
         "showUnlockHint": "Build two restaurants to unlock!",
-        "buttonBack": "spr_herbgarden_buttonback"
+        "buttonBack": "spr_herbgarden_buttonback",
+        "guideFor": "Reduce la cantidad de comida que necesitan los habitantes y da un efecto según la hierba.",
+        "guideAgainst": "Necesita personal y construir dos restaurantes para desbloquearlo."
     },
     {
         "className": "MedicalClinic",
@@ -576,12 +644,14 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 2,
-        "showUnlockHint": "Build a Refined Metals Factory to unlock!"
+        "showUnlockHint": "Build a Refined Metals Factory to unlock!",
+        "guideFor": "Mejora la salud y ayuda a vivir más tiempo.",
+        "guideAgainst": "Requiere personal y metal refinado para construirse."
     },
     {
         "className": "Pub",
         "name": "Bar",
-        "description": "Un buen lugar para reunirse.",
+        "description": "Local de reunión y entretenimiento con horario nocturno.",
         "food": 0,
         "wood": 12,
         "stone": 5,
@@ -590,12 +660,14 @@
         "category": "Entertainment",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Genera entretenimiento social en un espacio pequeño.",
+        "guideAgainst": "Necesita un trabajador y solo abre en ciertos horarios."
     },
     {
         "className": "Restaurant",
         "name": "Restaurante",
-        "description": "Un lugar acogedor donde se come bien.",
+        "description": "Local de comidas y entretenimiento.",
         "food": 10,
         "wood": 30,
         "stone": 10,
@@ -605,7 +677,9 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "jobs": 2,
-        "showUnlockHint": "Build at least five Pubs to unlock!"
+        "showUnlockHint": "Build at least five Pubs to unlock!",
+        "guideFor": "Ofrece comidas y entretenimiento a la colonia.",
+        "guideAgainst": "Requiere personal y construir cinco bares para desbloquearlo."
     },
     {
         "className": "FactoryPub",
@@ -620,7 +694,9 @@
         "category": "Entertainment",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "jobs": 2
+        "jobs": 2,
+        "guideFor": "Combina entretenimiento con producción de metal refinado.",
+        "guideAgainst": "No recibe las bonificaciones del laboratorio experimental."
     },
     {
         "className": "BlossomRestaurant",
@@ -634,12 +710,14 @@
         "category": "Entertainment",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Ofrece comidas entre flores; apilar varios aprovecha las ramas.",
+        "guideAgainst": "Consume bastante comida y madera al construirse."
     },
     {
         "className": "Park",
         "name": "Parque",
-        "description": "Un buen lugar para relajarse.",
+        "description": "Espacio verde de recreación diurna.",
         "food": 0,
         "wood": 20,
         "stone": 0,
@@ -648,12 +726,14 @@
         "category": "Entertainment",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "buttonBack": "spr_park_buttonbg"
+        "buttonBack": "spr_park_buttonbg",
+        "guideFor": "Ofrece entretenimiento al aire libre sin puestos de trabajo.",
+        "guideAgainst": "Abre de día y ocupa espacio."
     },
     {
         "className": "BotanicalGardens",
         "name": "Jardín botánico",
-        "description": "Un jardín lleno de plantas exóticas.",
+        "description": "Jardín recreativo con plantas exóticas.",
         "food": 0,
         "wood": 25,
         "stone": 0,
@@ -663,12 +743,14 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "buttonBack": "spr_botanicalgardens_buttonback",
-        "showUnlockHint": "Build at least ten Parks and five Labs to unlock!"
+        "showUnlockHint": "Build at least ten Parks and five Labs to unlock!",
+        "guideFor": "Ofrece entretenimiento en la naturaleza y cuenta para desbloquear la granja ecológica.",
+        "guideAgainst": "Abre de día; al apilarlos, solo el jardín de abajo funciona como entrada."
     },
     {
         "className": "Aquarium",
         "name": "Acuario",
-        "description": "¡Zambúllete y nada con los peces!",
+        "description": "Atracción acuática que quedó fuera del conjunto de edificios jugables.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -679,12 +761,14 @@
         "specialInfo": [],
         "buttonBack": "spr_botanicalgardens_buttonback",
         "showUnlockHint": "(it is not possible to unlock this building right now)",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Se diseñó como atracción acuática.",
+        "guideAgainst": "No se puede desbloquear en esta versión."
     },
     {
         "className": "NightClub",
         "name": "Discoteca",
-        "description": "Un lugar donde mucha gente se la pasará bien.",
+        "description": "Local de música y entretenimiento nocturno.",
         "food": 0,
         "wood": 20,
         "stone": 60,
@@ -693,7 +777,9 @@
         "category": "Entertainment",
         "unlockedByDefault": true,
         "specialInfo": [],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Ofrece entretenimiento nocturno.",
+        "guideAgainst": "Requiere un trabajador y materiales para construirse."
     },
     {
         "className": "ScrapyardNightClub",
@@ -710,12 +796,14 @@
         "unlockedByDefault": false,
         "specialInfo": [],
         "jobs": 1,
-        "buttonBack": "spr_synightclub_bg"
+        "buttonBack": "spr_synightclub_bg",
+        "guideFor": "Ofrece entretenimiento en una discoteca de temática mecánica.",
+        "guideAgainst": "Cuesta piezas, chips y metal refinado."
     },
     {
         "className": "ModernArtMuseum",
         "name": "Museo de arte moderno",
-        "description": "Arte abstracto de artistas emergentes.",
+        "description": "Museo dedicado al arte abstracto.",
         "food": 0,
         "wood": 40,
         "stone": 40,
@@ -727,12 +815,14 @@
         "specialInfo": [],
         "jobs": 1,
         "buttonBack": "spr_modernartmuseum_buttonback",
-        "showUnlockHint": "Build a Refined Metals Factory to unlock!"
+        "showUnlockHint": "Build a Refined Metals Factory to unlock!",
+        "guideFor": "Ofrece entretenimiento artístico y ayuda a desbloquear la colonia artística.",
+        "guideAgainst": "Requiere personal, metal refinado y una fábrica de ese metal para desbloquearse."
     },
     {
         "className": "StatueGarden",
         "name": "Jardín de esculturas",
-        "description": "Un jardín lleno de arte.",
+        "description": "Espacio recreativo con esculturas.",
         "food": 0,
         "wood": 60,
         "stone": 40,
@@ -742,7 +832,9 @@
         "category": "Entertainment",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "buttonBack": "spr_statuegarden_buttonback"
+        "buttonBack": "spr_statuegarden_buttonback",
+        "guideFor": "Ofrece un espacio artístico sin puestos de trabajo.",
+        "guideAgainst": "Cuesta madera, piedra y metal refinado."
     },
     {
         "className": "BoardGameStore",
@@ -760,12 +852,14 @@
         "specialInfo": [],
         "jobs": 1,
         "showUnlockHint": "(this building has been scrapped earlier in development)",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Se diseñó como punto de encuentro para jugar.",
+        "guideAgainst": "Edificio descartado; no se desbloquea normalmente."
     },
     {
         "className": "Arcade",
         "name": "Salón de videojuegos",
-        "description": "Juegos para toda la familia.",
+        "description": "Lugar de entretenimiento con máquinas de videojuegos.",
         "food": 0,
         "wood": 20,
         "stone": 100,
@@ -777,12 +871,14 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 1,
-        "showUnlockHint": "Build a Computer Chip Factory to unlock!"
+        "showUnlockHint": "Build a Computer Chip Factory to unlock!",
+        "guideFor": "Ofrece entretenimiento con videojuegos.",
+        "guideAgainst": "Requiere personal y chips para construirse."
     },
     {
         "className": "HoloGameHall",
         "name": "Salón de juegos holográficos",
-        "description": "¡Lleva los videojuegos al futuro!",
+        "description": "Salón recreativo con videojuegos holográficos.",
         "food": 0,
         "wood": 100,
         "stone": 500,
@@ -792,7 +888,9 @@
         "knowledge": 10000,
         "category": "Entertainment",
         "unlockedByDefault": false,
-        "specialInfo": []
+        "specialInfo": [],
+        "guideFor": "Ofrece videojuegos holográficos sin ocupar puestos de trabajo.",
+        "guideAgainst": "Construirlo requiere 40 chips y muchos materiales."
     },
     {
         "className": "Workshop",
@@ -810,7 +908,9 @@
         "specialInfo": [
             "unique"
         ],
-        "jobs": 2
+        "jobs": 2,
+        "guideFor": "Acelera las fábricas de piezas y puede producir conocimiento o piezas con madera.",
+        "guideAgainst": "Solo se admite uno; fabricar piezas en él consume madera."
     },
     {
         "className": "ExperimentalFarm",
@@ -829,7 +929,9 @@
             "unique"
         ],
         "jobs": 3,
-        "buttonBack": "spr_experimentalfarm_buttonback"
+        "buttonBack": "spr_experimentalfarm_buttonback",
+        "guideFor": "Produce comida y mejora el ritmo de las granjas de interior.",
+        "guideAgainst": "Solo se admite una; necesita trabajadores."
     },
     {
         "className": "Observatory",
@@ -848,7 +950,9 @@
             "unique",
             "rooftop"
         ],
-        "jobs": 3
+        "jobs": 3,
+        "guideFor": "Genera conocimiento con hasta 3 trabajadores.",
+        "guideAgainst": "Es único y solo va en el suelo o una azotea."
     },
     {
         "className": "ArtColony",
@@ -870,7 +974,9 @@
         "quality": 100,
         "jobs": 5,
         "showUnlockHint": "Build at least three Modern Art Museums to unlock!",
-        "buttonBack": "spr_artcolony_buttonback"
+        "buttonBack": "spr_artcolony_buttonback",
+        "guideFor": "Aloja a 5 con calidad 100 y aporta entretenimiento artístico.",
+        "guideAgainst": "Es única y requiere tres museos de arte moderno para desbloquearse."
     },
     {
         "className": "CityHall",
@@ -888,7 +994,9 @@
         "specialInfo": [
             "unique"
         ],
-        "jobs": 4
+        "jobs": 4,
+        "guideFor": "Permite aplicar políticas y cambiar el nombre de la ciudad.",
+        "guideAgainst": "Es único y requiere una inversión de comida, madera y piedra."
     },
     {
         "className": "StoneResearchCenter",
@@ -908,7 +1016,9 @@
             "unique"
         ],
         "showUnlockHint": "Build at least 15 Stone Mines and three Rock Teleporters to unlock!",
-        "additionalNoteForPeopleReadingThis": "You also need a Refined Metal Factory!"
+        "additionalNoteForPeopleReadingThis": "You also need a Refined Metal Factory!",
+        "guideFor": "Aumenta la producción de piedra de la ciudad.",
+        "guideAgainst": "El bono depende del conocimiento generado y de sus trabajadores."
     },
     {
         "className": "ComputerResearchCenter",
@@ -927,7 +1037,9 @@
             "unique"
         ],
         "jobs": 5,
-        "showUnlockHint": "Build at least five Labs and a Refined Metal Factory to unlock!"
+        "showUnlockHint": "Build at least five Labs and a Refined Metal Factory to unlock!",
+        "guideFor": "Genera conocimiento y abre el acceso a las fábricas de chips.",
+        "guideAgainst": "Es único; requiere laboratorios y una fábrica de metales refinados."
     },
     {
         "className": "LivingResearchCenter",
@@ -948,7 +1060,9 @@
         "residents": 2,
         "quality": 100,
         "jobs": 6,
-        "showUnlockHint": "Have at least 200 citizens with homes to unlock!"
+        "showUnlockHint": "Have at least 200 citizens with homes to unlock!",
+        "guideFor": "Investiga mejoras de vivienda, genera conocimiento y aloja a dos personas.",
+        "guideAgainst": "Es único y requiere 200 habitantes con hogar para desbloquearse."
     },
     {
         "className": "HackerHQ",
@@ -969,7 +1083,9 @@
         "residents": 6,
         "quality": 100,
         "jobs": 6,
-        "showUnlockHint": "Build at least three Arcades to unlock!"
+        "showUnlockHint": "Build at least three Arcades to unlock!",
+        "guideFor": "Aloja a 6 con calidad 100 y permite acceder a inventos de los hackers.",
+        "guideAgainst": "Es única y requiere tres salones de videojuegos para desbloquearse."
     },
     {
         "className": "AlienDecryptor",
@@ -987,7 +1103,9 @@
         "specialInfo": [
             "unique"
         ],
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Permite descifrar secretos alienígenas.",
+        "guideAgainst": "Es único y cuesta una gran cantidad de materiales avanzados."
     },
     {
         "className": "EscapeRoom",
@@ -1005,7 +1123,9 @@
         "specialInfo": [
             "unique"
         ],
-        "jobs": 1
+        "jobs": 1,
+        "guideFor": "Proporciona entretenimiento mediante juegos.",
+        "guideAgainst": "Es única y cuesta 500 de metal refinado y 30 chips."
     },
     {
         "className": "Misdirector",
@@ -1021,12 +1141,14 @@
         "unlockedByDefault": false,
         "specialInfo": [
             "unique"
-        ]
+        ],
+        "guideFor": "Cada desvío de un teletransporte genera conocimiento.",
+        "guideAgainst": "La persona desviada pierde tiempo y queda confundida."
     },
     {
         "className": "TheContraption",
         "name": "El artefacto",
-        "description": ".",
+        "description": "Proyecto de edificio que no llegó a estar disponible.",
         "food": 0,
         "wood": 20000,
         "stone": 20000,
@@ -1040,7 +1162,9 @@
             "unique"
         ],
         "additionalNoteForPeopleReadingThis": "Cancelled building.",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "No tiene una función disponible para el jugador.",
+        "guideAgainst": "Edificio descartado; no se desbloquea normalmente."
     },
     {
         "className": "SecretSocietyHouse",
@@ -1060,7 +1184,9 @@
         ],
         "residents": 8,
         "quality": 75,
-        "jobs": 8
+        "jobs": 8,
+        "guideFor": "Aloja a 8 y permite recibir encargos de la Sociedad Secreta.",
+        "guideAgainst": "Es única y cuesta abundante madera y piedra."
     },
     {
         "className": "TheMachine",
@@ -1077,7 +1203,9 @@
         "unlockedByDefault": false,
         "specialInfo": [
             "unique"
-        ]
+        ],
+        "guideFor": "Vuelve inmortales a los miembros de la Sociedad y produce recursos cada día.",
+        "guideAgainst": "Lo que produce es aleatorio; requiere muchos materiales."
     },
     {
         "className": "BlossomHippieHQ",
@@ -1099,7 +1227,9 @@
         "quality": 100,
         "jobs": 6,
         "showUnlockHint": "Build a stack of Botanical Gardens at least twenty buildings high to unlock!",
-        "additionalNoteForPeopleReadingThis": "You also need 750 citizens."
+        "additionalNoteForPeopleReadingThis": "You also need 750 citizens.",
+        "guideFor": "Aloja a 6 con calidad 100 y ofrece encargos especiales.",
+        "guideAgainst": "Es única y exige una torre alta de jardines botánicos para desbloquearse."
     },
     {
         "className": "FestivalHQ",
@@ -1117,7 +1247,9 @@
         "specialInfo": [
             "unique"
         ],
-        "jobs": 5
+        "jobs": 5,
+        "guideFor": "Permite organizar festivales para los habitantes.",
+        "guideAgainst": "Es única y cuesta 100 000 de madera."
     },
     {
         "className": "Supercomputer",
@@ -1134,12 +1266,14 @@
         "unlockedByDefault": false,
         "specialInfo": [
             "unique"
-        ]
+        ],
+        "guideFor": "Genera conocimiento y permite investigar mejoras urbanas.",
+        "guideAgainst": "Lo que genera depende de cuántos habitantes trabajen en laboratorios."
     },
     {
         "className": "TreeHuggerBase",
         "name": "Base de los abrazadores de árboles",
-        "description": "¿Quién no abrazaría a este árbol?",
+        "description": "Vivienda especial construida alrededor de un árbol.",
         "food": 100,
         "wood": 100,
         "stone": 0,
@@ -1155,7 +1289,9 @@
         "buttonBack": "spr_treehuggerbase",
         "residents": 3,
         "quality": 100,
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Aloja a 3 habitantes con calidad 100.",
+        "guideAgainst": "Es única y cuesta comida y madera."
     },
     {
         "className": "FossilMuseum",
@@ -1174,7 +1310,9 @@
             "unique"
         ],
         "jobs": 3,
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Educa a los visitantes y genera conocimiento al exhibir fósiles.",
+        "guideAgainst": "El conocimiento depende de los fósiles que hayas encontrado."
     },
     {
         "className": "StatueOfHappiness",
@@ -1193,7 +1331,9 @@
             "unique"
         ],
         "buttonBack": "spr_statueofhappiness_bg",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Es una recompensa por alcanzar 100 de felicidad.",
+        "guideAgainst": "Solo se admite una."
     },
     {
         "className": "StatueOfTheKey",
@@ -1212,7 +1352,9 @@
             "unique"
         ],
         "buttonBack": "spr_statueofthekey_bg",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Es una recompensa de la Sociedad Secreta de la Llave.",
+        "guideAgainst": "Solo se admite una; depende de alcanzar el cumpleaños indicado."
     },
     {
         "className": "Beacon",
@@ -1232,12 +1374,14 @@
             "rooftop"
         ],
         "showUnlockHint": "Maintain :D or better happiness for at least fourteen days to unlock!",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Es una recompensa por mantener un nivel alto de felicidad.",
+        "guideAgainst": "Es único; solo va en el suelo o una azotea."
     },
     {
         "className": "ShadyHome",
         "name": "Casa sospechosa",
-        "description": "",
+        "description": "Vivienda que quedó fuera del conjunto de edificios jugables.",
         "food": 10,
         "wood": 0,
         "stone": 100,
@@ -1251,12 +1395,14 @@
         "residents": 8,
         "quality": 55,
         "additionalNoteForPeopleReadingThis": "Cancelled for now; may come back later.",
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Está definida con 8 plazas, pero no está disponible.",
+        "guideAgainst": "Edificio descartado; no se desbloquea normalmente."
     },
     {
         "className": "UnknownBuilding",
         "name": "Edificio desconocido",
-        "description": "???",
+        "description": "Marcador interno de edificios sin identificar.",
         "food": 0,
         "wood": 0,
         "stone": 0,
@@ -1265,6 +1411,8 @@
         "category": "None",
         "unlockedByDefault": false,
         "specialInfo": [],
-        "notUnlockedWithAll": true
+        "notUnlockedWithAll": true,
+        "guideFor": "Es un marcador para edificios sin identificar.",
+        "guideAgainst": "No se puede construir desde el menú normal."
     }
 ]

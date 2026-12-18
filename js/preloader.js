@@ -2,7 +2,7 @@ window.useGamePack = true;
 if (window.gamePreloads == undefined) window.gamePreloads = [];
 if (window.gamePreloadsBefore == undefined) window.gamePreloadsBefore = [];
 if (window.useGamePack) {
-    window.gamePreloads.push("js/jspack.js?v=chart-text-20261218");
+    window.gamePreloads.push("js/jspack.js?v=building-guide-20261218");
 } else {
     window.gamePreloads.push("js/game_js.js");
     window.gamePreloads.push("js/pixi-sound.js");
@@ -44,6 +44,30 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
             textHeight: {get: function() { return this.height; }}
         });
         return label;
+    };
+
+    // Read each card from the same record the game uses for actual building stats.
+    window.addBuildingGuideToWindow = function(gui, info, TextElement) {
+        if (!info.guideFor || !info.guideAgainst) return;
+        var width = Math.max(130, Math.min(232, gui.game.rect.width - 60));
+        var costKeys = [
+            ["food", "comida"], ["wood", "madera"], ["stone", "piedra"],
+            ["machineParts", "piezas mecánicas"], ["refinedMetal", "metal refinado"],
+            ["computerChips", "chips"], ["cacao", "cacao"], ["chocolate", "chocolate"]
+        ];
+        var costs = costKeys.filter(function(entry) { return info[entry[0]] > 0; })
+            .map(function(entry) { return info[entry[0]].toLocaleString("es") + " de " + entry[1]; });
+        function section(title, body) {
+            var holder = gui.windowInner, stage = gui.innerWindowStage;
+            holder.addChild(new TextElement(holder, stage, title, null, "Arial",
+                {left: 0, right: 0, top: 6, bottom: 0}, width, false, {size: 11, weight: "600"}));
+            holder.addChild(new TextElement(holder, stage, body, null, "Arial",
+                {left: 0, right: 0, top: 1, bottom: 1}, width, false, {size: 10, weight: "400"}));
+        }
+        section("Descripción", info.description.replace(/!unlocks/g, ""));
+        section("Ventajas", info.guideFor);
+        section("Desventajas", info.guideAgainst);
+        if (costs.length) section("Costo base de construcción", costs.join(", ") + ".");
     };
 
     window.createLoadingTextP = function(text) {
