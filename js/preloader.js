@@ -2,7 +2,7 @@ window.useGamePack = true;
 if (window.gamePreloads == undefined) window.gamePreloads = [];
 if (window.gamePreloadsBefore == undefined) window.gamePreloadsBefore = [];
 if (window.useGamePack) {
-    window.gamePreloads.push("js/jspack.js?v=impulso-x3-20261208");
+    window.gamePreloads.push("js/jspack.js?v=chart-text-20261218");
 } else {
     window.gamePreloads.push("js/game_js.js");
     window.gamePreloads.push("js/pixi-sound.js");
@@ -16,6 +16,36 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
 
 (function() {
     var uiFontFamily = '"Segoe UI Variable", "Segoe UI", system-ui, sans-serif';
+    // Use one browser-rendered text texture per chart label/title instead of tiny bitmap glyphs.
+    window.createSharpUiText = function(text, size, weight, wrapWidth) {
+        var pixi = window.PIXI;
+        var label = new pixi.Text(text, {
+            fontFamily: uiFontFamily,
+            fontSize: size,
+            fontWeight: weight || "400",
+            fill: 0xffffff,
+            wordWrap: !!wrapWidth,
+            wordWrapWidth: wrapWidth || 250
+        });
+        label.resolution = 4;
+        // Pixi 4 normally resets Text to the renderer's 1x resolution at draw time.
+        label.renderWebGL = function(renderer) {
+            this.updateText(true);
+            pixi.Sprite.prototype.renderWebGL.call(this, renderer);
+        };
+        label._renderCanvas = function(renderer) {
+            this.updateText(true);
+            pixi.Sprite.prototype._renderCanvas.call(this, renderer);
+        };
+        label.texture.baseTexture.scaleMode = pixi.SCALE_MODES.LINEAR;
+        label.tint = 0x222222;
+        Object.defineProperties(label, {
+            textWidth: {get: function() { return this.width; }},
+            textHeight: {get: function() { return this.height; }}
+        });
+        return label;
+    };
+
     window.createLoadingTextP = function(text) {
         var loadingText = document.createElement("P");
         loadingText.style.position = "absolute";
