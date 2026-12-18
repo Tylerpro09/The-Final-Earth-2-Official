@@ -172,6 +172,16 @@
         "knowledge": 3
     },
     {
+        "className": "SelectiveLogging",
+        "name": "Tala selectiva",
+        "description": "El bosque se agota un 25 % menos con cada acción de tala, sin reducir la madera obtenida. Se puede combinar con Mejores hachas.",
+        "food": 0,
+        "wood": 6,
+        "stone": 4,
+        "machineParts": 0,
+        "knowledge": 10
+    },
+    {
         "className": "AIMining",
         "name": "Minería asistida por IA",
         "description": "Aumenta la velocidad de extracción de piedra en un 30 %.",

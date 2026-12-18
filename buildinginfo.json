@@ -321,7 +321,7 @@
         "unlockedByDefault": true,
         "specialInfo": [],
         "jobs": 4,
-        "guideFor": "Ofrece 4 puestos de trabajo. Mejores hachas aumenta un 20 % la madera obtenida por tala.",
+        "guideFor": "Ofrece 4 puestos de trabajo. Mejores hachas aumenta un 20 % la madera obtenida por tala. Tala selectiva reduce el desgaste del bosque un 25 % por cada tala.",
         "guideAgainst": "Necesita leñadores y árboles accesibles."
     },
     {
