@@ -143,8 +143,8 @@
     },
     {
         "className": "FarmDripIrrigation",
-        "name": "Riego por goteo",
-        "description": "Los cultivos crecen un 25 % más rápido, tanto con el trabajo de los granjeros como de forma natural. La cantidad de comida por cosecha no cambia.",
+        "name": "Herramientas de cosecha",
+        "description": "Aumenta un 20 % la comida base por cosecha: de 25 a 30 unidades. Conserva las otras bonificaciones y no cambia la velocidad de crecimiento.",
         "food": 0,
         "wood": 5,
         "stone": 3,

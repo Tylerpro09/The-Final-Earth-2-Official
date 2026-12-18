@@ -354,7 +354,7 @@
         "specialInfo": [],
         "jobs": 2,
         "buttonBack": "spr_indoorfarm_buttonback",
-        "guideFor": "Produce comida dentro de la colonia. El riego por goteo acelera el crecimiento de los cultivos un 25 %.",
+        "guideFor": "Produce comida dentro de la colonia. Con Herramientas de cosecha, el rendimiento base sube de 25 a 30 unidades de comida por cosecha.",
         "guideAgainst": "Necesita trabajadores; tiene 2 puestos."
     },
     {
