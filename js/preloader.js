@@ -15,6 +15,7 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
 }
 
 (function() {
+    var uiFontFamily = '"Segoe UI Variable", "Segoe UI", system-ui, sans-serif';
     window.createLoadingTextP = function(text) {
         var loadingText = document.createElement("P");
         loadingText.style.position = "absolute";
@@ -23,13 +24,29 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
         loadingText.style.transform = "translate(-50%, -50%)";
         loadingText.innerText = text;
         loadingText.setAttribute("role", "status");
-        loadingText.style.fontFamily = "Arial, sans-serif";
+        loadingText.style.fontFamily = uiFontFamily;
         loadingText.style.fontSize = "1.5em";
         loadingText.style.color = "#e0e0e0";
         loadingText.style.margin = "0";
         loadingText.style.opacity = 1;
         document.body.appendChild(loadingText);
         return loadingText;
+    }
+
+    // Filter only the high-resolution glyph atlases; sprites remain pixel-sharp.
+    function enableSmoothGameText() {
+        var pixi = window.PIXI;
+        var bitmapText = pixi && pixi.extras && pixi.extras.BitmapText;
+        if (!bitmapText || bitmapText.registerFont.smoothUi) return;
+        var registerFont = bitmapText.registerFont;
+        bitmapText.registerFont = function(data, texture) {
+            var page = data.getElementsByTagName("page")[0];
+            if (page && /-smooth@2x\.png$/.test(page.getAttribute("file") || "")) {
+                texture.baseTexture.scaleMode = pixi.SCALE_MODES.LINEAR;
+            }
+            return registerFont.apply(this, arguments);
+        };
+        bitmapText.registerFont.smoothUi = true;
     }
 
     var loadingExplainer;
@@ -64,7 +81,7 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
                 window.setTimeout(nextInterval, 3300);
             }
         }, 2200 + 3300);
-        loadingExText.style.fontFamily = "Arial, sans-serif";
+        loadingExText.style.fontFamily = uiFontFamily;
         loadingExText.style.fontSize = "1.5em";
         loadingExText.style.color = "#e0e0e0";
         loadingExText.style.margin = "0";
@@ -101,7 +118,8 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
         removeLoadingExplainer();
 
         var panel = document.createElement("div");
-        panel.style.cssText = "position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:1rem;text-align:center;background:#000;color:#eee;font:1rem Arial,sans-serif";
+        panel.style.cssText = "position:fixed;inset:0;z-index:1000;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;padding:1rem;text-align:center;background:#000;color:#eee;font-size:1rem";
+        panel.style.fontFamily = uiFontFamily;
         panel.setAttribute("lang", spanish ? "es" : "en");
 
         var message = document.createElement("p");
@@ -126,7 +144,10 @@ for (var i = window.gamePreloadsBefore.length - 1; i >= 0; i--) {
             return;
         }
         var script = document.createElement("script");
-        script.onload = loadAdditionals;
+        script.onload = function () {
+            enableSmoothGameText();
+            loadAdditionals();
+        };
         script.onerror = showLoadError;
         script.src = window.gamePreloads.pop();
         document.head.appendChild(script);
