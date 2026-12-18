@@ -354,7 +354,7 @@
         "specialInfo": [],
         "jobs": 2,
         "buttonBack": "spr_indoorfarm_buttonback",
-        "guideFor": "Produce comida dentro de la colonia.",
+        "guideFor": "Produce comida dentro de la colonia. El riego por goteo acelera el crecimiento de los cultivos un 25 %.",
         "guideAgainst": "Necesita trabajadores; tiene 2 puestos."
     },
     {
