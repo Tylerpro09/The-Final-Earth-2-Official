@@ -2,7 +2,7 @@ window.useGamePack = true;
 if (window.gamePreloads == undefined) window.gamePreloads = [];
 if (window.gamePreloadsBefore == undefined) window.gamePreloadsBefore = [];
 if (window.useGamePack) {
-    window.gamePreloads.push("js/jspack.js?v=vivero-esquejes-20261218");
+    window.gamePreloads.push("js/jspack.js?v=aula-equipada-20261218");
 } else {
     window.gamePreloads.push("js/game_js.js");
     window.gamePreloads.push("js/pixi-sound.js");

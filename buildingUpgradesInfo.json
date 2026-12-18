@@ -532,5 +532,15 @@
         "stone": 40,
         "machineParts": 8,
         "knowledge": 100
+    },
+    {
+        "className": "EquippedClassroom",
+        "name": "Aula equipada",
+        "description": "Los estudiantes aprenden un 50 % más en cada jornada de clases. No aumenta la capacidad de la escuela ni el nivel máximo de educación.",
+        "food": 0,
+        "wood": 12,
+        "stone": 8,
+        "machineParts": 0,
+        "knowledge": 15
     }
 ]
