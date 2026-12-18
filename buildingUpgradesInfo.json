@@ -542,5 +542,15 @@
         "stone": 8,
         "machineParts": 0,
         "knowledge": 15
+    },
+    {
+        "className": "SchoolAnnex",
+        "name": "Ampliación de aulas",
+        "description": "Sube la capacidad base de 30 a 45 estudiantes, sin contratar a otro docente. Las políticas educativas siguen ajustando el cupo. Compatible con Aula equipada.",
+        "food": 0,
+        "wood": 20,
+        "stone": 12,
+        "machineParts": 0,
+        "knowledge": 25
     }
 ]
